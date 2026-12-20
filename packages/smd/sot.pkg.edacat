@@ -1,0 +1,16 @@
+// EdaCat-StdLib — SOT SMD Packages (KDL v2.0.0)
+
+package "SOT-23-3" {
+    description "SOT-23 3-pin transistor / regulator"
+    pad "1" type="smd" layer="F.Cu" x="-0.95mm" y="-1.1mm" w="0.6mm" h="0.9mm"
+    pad "2" type="smd" layer="F.Cu" x="0.95mm"  y="-1.1mm" w="0.6mm" h="0.9mm"
+    pad "3" type="smd" layer="F.Cu" x="0mm"     y="1.1mm"  w="0.6mm" h="0.9mm"
+}
+
+package "SOT-223-3" {
+    description "SOT-223 3-pin + thermal tab regulator (AMS1117)"
+    pad "1" type="smd" layer="F.Cu" x="-2.3mm" y="-3.15mm" w="1.0mm" h="1.8mm"
+    pad "2" type="smd" layer="F.Cu" x="0mm"    y="-3.15mm" w="1.0mm" h="1.8mm"
+    pad "3" type="smd" layer="F.Cu" x="2.3mm"  y="-3.15mm" w="1.0mm" h="1.8mm"
+    pad "2" type="smd" layer="F.Cu" x="0mm"    y="3.15mm"  w="3.3mm" h="1.8mm"
+}

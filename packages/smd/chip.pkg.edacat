@@ -1,0 +1,61 @@
+// EdaCat-StdLib — Standard Chip SMD Packages (KDL v2.0.0)
+
+package "R_0402" {
+    description "0402 (1005 metric) chip resistor"
+    pad "1" type="smd" layer="F.Cu" x="-0.5mm" y="0mm" w="0.6mm" h="0.6mm"
+    pad "2" type="smd" layer="F.Cu" x="0.5mm"  y="0mm" w="0.6mm" h="0.6mm"
+}
+
+package "R_0603" {
+    description "0603 (1608 metric) chip resistor"
+    pad "1" type="smd" layer="F.Cu" x="-0.8mm" y="0mm" w="0.9mm" h="0.95mm"
+    pad "2" type="smd" layer="F.Cu" x="0.8mm"  y="0mm" w="0.9mm" h="0.95mm"
+}
+
+package "R_0805" {
+    description "0805 (2012 metric) chip resistor"
+    pad "1" type="smd" layer="F.Cu" x="-1.0mm" y="0mm" w="1.0mm" h="1.3mm"
+    pad "2" type="smd" layer="F.Cu" x="1.0mm"  y="0mm" w="1.0mm" h="1.3mm"
+}
+
+package "C_0402" {
+    description "0402 (1005 metric) ceramic capacitor"
+    pad "1" type="smd" layer="F.Cu" x="-0.5mm" y="0mm" w="0.6mm" h="0.6mm"
+    pad "2" type="smd" layer="F.Cu" x="0.5mm"  y="0mm" w="0.6mm" h="0.6mm"
+}
+
+package "C_0603" {
+    description "0603 (1608 metric) ceramic capacitor"
+    pad "1" type="smd" layer="F.Cu" x="-0.8mm" y="0mm" w="0.9mm" h="0.95mm"
+    pad "2" type="smd" layer="F.Cu" x="0.8mm"  y="0mm" w="0.9mm" h="0.95mm"
+}
+
+package "C_0805" {
+    description "0805 (2012 metric) ceramic capacitor"
+    pad "1" type="smd" layer="F.Cu" x="-1.0mm" y="0mm" w="1.0mm" h="1.3mm"
+    pad "2" type="smd" layer="F.Cu" x="1.0mm"  y="0mm" w="1.0mm" h="1.3mm"
+}
+
+package "C_1206" {
+    description "1206 (3216 metric) capacitor"
+    pad "1" type="smd" layer="F.Cu" x="-1.5mm" y="0mm" w="1.1mm" h="1.7mm"
+    pad "2" type="smd" layer="F.Cu" x="1.5mm"  y="0mm" w="1.1mm" h="1.7mm"
+}
+
+package "L_0603" {
+    description "0603 (1608 metric) chip inductor"
+    pad "1" type="smd" layer="F.Cu" x="-0.8mm" y="0mm" w="0.9mm" h="0.95mm"
+    pad "2" type="smd" layer="F.Cu" x="0.8mm"  y="0mm" w="0.9mm" h="0.95mm"
+}
+
+package "SOD-323" {
+    description "SOD-323 small-signal diode"
+    pad "1" type="smd" layer="F.Cu" x="-1.1mm" y="0mm" w="0.7mm" h="0.8mm"
+    pad "2" type="smd" layer="F.Cu" x="1.1mm"  y="0mm" w="0.7mm" h="0.8mm"
+}
+
+package "LED_0603" {
+    description "0603 (1608 metric) SMD LED"
+    pad "1" type="smd" layer="F.Cu" x="-0.8mm" y="0mm" w="0.85mm" h="0.9mm"
+    pad "2" type="smd" layer="F.Cu" x="0.8mm"  y="0mm" w="0.85mm" h="0.9mm"
+}

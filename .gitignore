@@ -1,0 +1,4 @@
+# Transient EdaCat runtime state
+.edacat/
+.DS_Store
+Thumbs.db

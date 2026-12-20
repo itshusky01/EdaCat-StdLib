@@ -1,0 +1,15 @@
+// EdaCat-StdLib — Pin Header Packages (KDL v2.0.0)
+
+package "HDR_1x2_2.54" {
+    description "1x2 2.54mm through-hole pin header"
+    pad "1" type="thru" layer="F.Cu" x="0mm"    y="0mm" w="1.7mm" h="1.7mm" shape="rect" drill="1.0mm"
+    pad "2" type="thru" layer="F.Cu" x="2.54mm" y="0mm" w="1.7mm" h="1.7mm" shape="oval" drill="1.0mm"
+}
+
+package "HDR_1x4_2.54" {
+    description "1x4 2.54mm through-hole pin header"
+    pad "1" type="thru" layer="F.Cu" x="0mm"    y="0mm" w="1.7mm" h="1.7mm" shape="rect" drill="1.0mm"
+    pad "2" type="thru" layer="F.Cu" x="2.54mm" y="0mm" w="1.7mm" h="1.7mm" shape="oval" drill="1.0mm"
+    pad "3" type="thru" layer="F.Cu" x="5.08mm" y="0mm" w="1.7mm" h="1.7mm" shape="oval" drill="1.0mm"
+    pad "4" type="thru" layer="F.Cu" x="7.62mm" y="0mm" w="1.7mm" h="1.7mm" shape="oval" drill="1.0mm"
+}

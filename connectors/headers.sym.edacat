@@ -1,0 +1,23 @@
+// EdaCat-StdLib — Connector Symbols (KDL v2.0.0)
+
+symbol "CONN_1x2" {
+    rect x1=-2 y1=-2 x2=2 y2=2
+    pin "1" name="1" elec=passive x=4 y=1  len=2 dir=left
+    pin "2" name="2" elec=passive x=4 y=-1 len=2 dir=left
+}
+
+symbol "CONN_1x4" {
+    rect x1=-2 y1=-4 x2=2 y2=4
+    pin "1" name="1" elec=passive x=4 y=3  len=2 dir=left
+    pin "2" name="2" elec=passive x=4 y=1  len=2 dir=left
+    pin "3" name="3" elec=passive x=4 y=-1 len=2 dir=left
+    pin "4" name="4" elec=passive x=4 y=-3 len=2 dir=left
+}
+
+symbol "CONN_SWD_4P" {
+    rect x1=-4 y1=-4 x2=4 y2=4
+    pin "1" name="3V3"   elec=power-in x=6 y=3  len=2 dir=left
+    pin "2" name="SWDIO" elec=bidir    x=6 y=1  len=2 dir=left
+    pin "3" name="SWCLK" elec=input    x=6 y=-1 len=2 dir=left
+    pin "4" name="GND"   elec=power-in x=6 y=-3 len=2 dir=left
+}
