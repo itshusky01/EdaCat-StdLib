@@ -2,7 +2,7 @@
 
 symbol "LDO_3PIN" {
     rect x1=-4 y1=-3 x2=4 y2=3
-    pin "3" name="VIN"  elec=power-in  x=-6 y=1  len=2 dir=right
-    pin "2" name="VOUT" elec=power-out x=6  y=1  len=2 dir=left
-    pin "1" name="GND"  elec=power-in  x=0  y=-5 len=2 dir=up
+    pin "3" name="VIN"  elec=power-in  x=-6 y=1  len=2 dir=left
+    pin "2" name="VOUT" elec=power-out x=6  y=1  len=2 dir=right
+    pin "1" name="GND"  elec=power-in  x=0  y=-5 len=2 dir=down
 }
