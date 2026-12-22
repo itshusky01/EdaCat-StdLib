@@ -30,7 +30,7 @@ stdlib = { path = "vendor/stdlib" }
 
 Reference components and footprints using the `@stdlib/...` namespace:
 
-```kdl
+```ec
 part "R1" comp="@stdlib/passives/R_0603" x=20 y=20 value="10k"
 part "C1" comp="@stdlib/passives/C_0603" x=40 y=20 value="100nF"
 part "U1" comp="@stdlib/power/AMS1117_3V3" x=60 y=20
