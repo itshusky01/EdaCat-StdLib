@@ -1,0 +1,72 @@
+// EdaCat Standard Library — Power Regulator Symbols (strict 2-tier .sym.aeda)
+
+symbol LDO_3PIN {
+    prefix U
+    category "Power/LDO"
+    tags ["power", "regulator", "ldo"]
+    default-pkg "SOT-223-3"
+    recommended-pkgs ["SOT-223-3", "SOT-23-3"]
+    pkg "SOT-223-3" map={ "1": "1", "2": "2", "3": "3" }
+    pkg "SOT-23-3" map={ "1": "1", "2": "2", "3": "3" }
+    field ref at (0, 4.2) anchor=bottom-center
+    field value at (0, -6.5) anchor=top-center
+    rect from (-4, -3) to (4, 3) fill=bg
+    pin 3 at (-6, 1) name="VIN" side=left len=2 type=power-in
+    pin 2 at (6, 1) name="VOUT" side=right len=2 type=power-out
+    pin 1 at (0, -5) name="GND" side=bottom len=2 type=power-in
+}
+
+symbol AMS1117_3V3 extends LDO_3PIN {
+    value "3.3V"
+    mpn "AMS1117-3.3"
+    description "1A 3.3V Low Dropout Linear Regulator"
+    default-pkg "SOT-223-3"
+}
+
+symbol AMS1117_5V0 extends LDO_3PIN {
+    value "5.0V"
+    mpn "AMS1117-5.0"
+    description "1A 5.0V Low Dropout Linear Regulator"
+    default-pkg "SOT-223-3"
+}
+
+symbol LDO_5Pin_EN {
+    prefix U
+    category "Power/LDO"
+    tags ["power", "regulator", "ldo", "enable", "sot-23-5"]
+    description "5-Pin Low-Dropout Linear Regulator with Enable & Bypass (SOT-23-5: AP2112K / RT9013 / MIC5219)"
+    default-pkg "SOT-23-5"
+    recommended-pkgs ["SOT-23-5"]
+    field ref at (0, 5.2) anchor=bottom-center
+    field value at (0, -5.2) anchor=top-center
+    rect from (-5, -4) to (5, 4) fill=bg
+    pin 1 at (-7, 2) name="VIN" side=left len=2 type=power-in
+    pin 3 at (-7, 0) name="EN" side=left len=2 type=in
+    pin 2 at (-7, -2) name="GND" side=left len=2 type=power-in
+    pin 5 at (7, 2) name="VOUT" side=right len=2 type=power-out
+    pin 4 at (7, -2) name="BP" side=right len=2 type=passive
+    prop vout=3.3V
+    prop iout-max=600mA
+}
+
+symbol Buck_Sync_8P {
+    prefix U
+    category "Power/Buck"
+    tags ["power", "dcdc", "buck", "synchronous", "regulator", "soic-8"]
+    description "8-Pin Synchronous Step-Down Buck Converter (SOIC-8)"
+    default-pkg "SOIC-8"
+    recommended-pkgs ["SOIC-8"]
+    field ref at (0, 6.2) anchor=bottom-center
+    field value at (0, -6.2) anchor=top-center
+    rect from (-5, -5) to (5, 5) fill=bg
+    pin 2 at (-7, 3) name="VIN" side=left len=2 type=power-in
+    pin 7 at (-7, 1) name="EN" side=left len=2 type=in
+    pin 8 at (-7, -1) name="SS" side=left len=2 type=passive
+    pin 4 at (-7, -3) name="GND" side=left len=2 type=power-in
+    pin 1 at (7, 3) name="BS" side=right len=2 type=passive
+    pin 3 at (7, 1) name="SW" side=right len=2 type=power-out
+    pin 5 at (7, -1) name="FB" side=right len=2 type=in
+    pin 6 at (7, -3) name="COMP" side=right len=2 type=passive
+    prop vin-max=28V
+    prop iout-max=3A
+}

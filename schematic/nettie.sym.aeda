@@ -1,0 +1,40 @@
+// EdaCat Standard Library — Net-Tie Symbols (strict 2-tier .sym.aeda)
+// Bridges distinct ground/return domains (e.g. AGND <-> DGND) at a single star-point on PCB copper without BOM/CPL entries.
+
+symbol NetTie_2 bom=false pos=false {
+    prefix NT
+    value "NetTie_2"
+    category "Schematic/NetTie"
+    tags ["net-tie", "ground", "star-point", "bridge"]
+    description "2-terminal bare-copper net tie bridging two distinct return domains"
+    role net-tie
+    default-pkg "NetTie-2_SMD_0.5mm"
+    recommended-pkgs ["NetTie-2_SMD_0.5mm"]
+    field ref at (0, 2.2) anchor=bottom-center
+    field value at (0, -2.2) anchor=top-center visible=false
+    pin 1 at (-3, 0) name="1" side=left len=1.5 type=passive hide-name hide-num
+    pin 2 at (3, 0) name="2" side=right len=1.5 type=passive hide-name hide-num
+    circle at (0, 0) r=1.5 fill=bg
+    line from (-1.5, 0) to (1.5, 0)
+    circle at (0, 0) r=0.35 fill=outline
+}
+
+symbol NetTie_3 bom=false pos=false {
+    prefix NT
+    value "NetTie_3"
+    category "Schematic/NetTie"
+    tags ["net-tie", "ground", "star-point", "bridge"]
+    description "3-terminal bare-copper net tie bridging three distinct return domains"
+    role net-tie
+    default-pkg "NetTie-3_SMD_0.5mm"
+    recommended-pkgs ["NetTie-3_SMD_0.5mm"]
+    field ref at (0, 2.6) anchor=bottom-center
+    field value at (0, -3.6) anchor=top-center visible=false
+    pin 1 at (-3, 0) name="1" side=left len=1.5 type=passive hide-name hide-num
+    pin 2 at (3, 0) name="2" side=right len=1.5 type=passive hide-name hide-num
+    pin 3 at (0, -3) name="3" side=bottom len=1.5 type=passive hide-name hide-num
+    circle at (0, 0) r=1.5 fill=bg
+    line from (-1.5, 0) to (1.5, 0)
+    line from (0, 0) to (0, -1.5)
+    circle at (0, 0) r=0.35 fill=outline
+}

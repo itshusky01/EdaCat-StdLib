@@ -1,0 +1,32 @@
+// EdaCat Standard Library — Hierarchical Sheet Port Symbols (strict .sym.aeda)
+// Origin (0, 0) is the electrical wire attachment tip; Y points upward.
+
+symbol PORT_IN mechanical=true {
+    prefix "#PORT"
+    category "Schematic/Ports"
+    tags ["port", "hierarchy", "input"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field name at (-2.5, -0.35) anchor=center
+    polyline (0, 0) -> (-0.8, 0.6) -> (-4.2, 0.6) -> (-4.2, -0.6) -> (-0.8, -0.6) fill=outline
+}
+
+symbol PORT_OUT mechanical=true {
+    prefix "#PORT"
+    category "Schematic/Ports"
+    tags ["port", "hierarchy", "output"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field name at (2.5, -0.35) anchor=center
+    polyline (0, 0) -> (0.8, 0.6) -> (4.2, 0.6) -> (4.2, -0.6) -> (0.8, -0.6) fill=outline
+}
+
+symbol PORT_BIDIR mechanical=true {
+    prefix "#PORT"
+    category "Schematic/Ports"
+    tags ["port", "hierarchy", "bidir"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field name at (2.15, -0.35) anchor=center
+    polyline (0, 0) -> (0.7, 0.6) -> (3.6, 0.6) -> (4.3, 0) -> (3.6, -0.6) -> (0.7, -0.6) fill=outline
+}

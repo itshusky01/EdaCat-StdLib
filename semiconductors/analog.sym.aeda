@@ -1,0 +1,103 @@
+// EdaCat Standard Library — Analog & Interface IC Symbols (strict 2-tier .sym.aeda)
+
+symbol OpAmp_Single {
+    prefix U
+    category "Semiconductors/Analog/OpAmp"
+    tags ["opamp", "analog", "amplifier", "sot-23-5"]
+    description "Single Operational Amplifier (SOT-23-5: 1=OUT, 2=V-, 3=IN+, 4=IN-, 5=V+)"
+    default-pkg "SOT-23-5"
+    recommended-pkgs ["SOT-23-5"]
+    field ref at (2, 3.2) anchor=bottom-left
+    field value at (2, -3.2) anchor=top-left
+    polyline (-3, 3) -> (-3, -3) -> (3, 0) -> (-3, 3) fill=bg
+    line from (-2.4, 1.0) to (-1.6, 1.0)
+    line from (-2.0, 0.6) to (-2.0, 1.4)
+    line from (-2.4, -1.0) to (-1.6, -1.0)
+    pin 3 at (-5, 1) name="IN+" side=left len=2 type=in hide-name
+    pin 4 at (-5, -1) name="IN-" side=left len=2 type=in hide-name
+    pin 1 at (5, 0) name="OUT" side=right len=2 type=out hide-name
+    pin 5 at (-1, 4) name="V+" side=top len=2 type=power-in
+    pin 2 at (-1, -4) name="V-" side=bottom len=2 type=power-in
+}
+
+symbol OpAmp_Dual {
+    prefix U
+    category "Semiconductors/Analog/OpAmp"
+    tags ["opamp", "analog", "dual", "amplifier", "soic-8"]
+    description "Dual Operational Amplifier with Swappable Units (SOIC-8: LM358 / OPA2333 / TL072)"
+    default-pkg "SOIC-8"
+    recommended-pkgs ["SOIC-8"]
+    unit A name="Amp A" swap-group="opamp" {
+        field ref at (0, 3.5) anchor=bottom-center
+        field value at (0, -3.5) anchor=top-center
+        polyline (-3, 3) -> (-3, -3) -> (3, 0) -> (-3, 3) fill=bg
+        line from (-2.4, 1.0) to (-1.6, 1.0)
+        line from (-2.0, 0.6) to (-2.0, 1.4)
+        line from (-2.4, -1.0) to (-1.6, -1.0)
+        pin 3 at (-5, 1) name="IN+" side=left len=2 type=in hide-name
+        pin 2 at (-5, -1) name="IN-" side=left len=2 type=in hide-name
+        pin 1 at (5, 0) name="OUT" side=right len=2 type=out hide-name
+    }
+    unit B name="Amp B" swap-group="opamp" {
+        field ref at (0, 3.5) anchor=bottom-center
+        field value at (0, -3.5) anchor=top-center
+        polyline (-3, 3) -> (-3, -3) -> (3, 0) -> (-3, 3) fill=bg
+        line from (-2.4, 1.0) to (-1.6, 1.0)
+        line from (-2.0, 0.6) to (-2.0, 1.4)
+        line from (-2.4, -1.0) to (-1.6, -1.0)
+        pin 5 at (-5, 1) name="IN+" side=left len=2 type=in hide-name
+        pin 6 at (-5, -1) name="IN-" side=left len=2 type=in hide-name
+        pin 7 at (5, 0) name="OUT" side=right len=2 type=out hide-name
+    }
+    unit C name="Power" {
+        field ref at (2, 2.2) anchor=bottom-left
+        field value at (2, -2.2) anchor=top-left
+        rect from (-1.5, -2) to (1.5, 2) fill=bg
+        pin 8 at (0, 4) name="V+" side=top len=2 type=power-in
+        pin 4 at (0, -4) name="V-" side=bottom len=2 type=power-in
+    }
+}
+
+symbol CAN_Transceiver {
+    prefix U
+    category "Semiconductors/Interface/CAN"
+    tags ["can", "transceiver", "interface", "automotive", "soic-8"]
+    description "High-Speed CAN Bus Transceiver (SOIC-8: TJA1050 / SN65HVD230 / MCP2551)"
+    default-pkg "SOIC-8"
+    recommended-pkgs ["SOIC-8"]
+    field ref at (0, 6.2) anchor=bottom-center
+    field value at (0, -6.2) anchor=top-center
+    rect from (-5, -5) to (5, 5) fill=bg
+    pin 1 at (-7, 3) name="TXD" side=left len=2 type=in
+    pin 4 at (-7, 1) name="RXD" side=left len=2 type=out
+    pin 8 at (-7, -1) name="STB" side=left len=2 type=in
+    pin 2 at (-7, -3) name="GND" side=left len=2 type=power-in
+    pin 3 at (7, 3) name="VCC" side=right len=2 type=power-in
+    pin 7 at (7, 1) name="CANH" side=right len=2 type=io
+    pin 6 at (7, -1) name="CANL" side=right len=2 type=io
+    pin 5 at (7, -3) name="VREF" side=right len=2 type=out
+    prop vcc=3.3V
+    prop data-rate="1Mbps"
+}
+
+symbol RS485_Transceiver {
+    prefix U
+    category "Semiconductors/Interface/RS485"
+    tags ["rs485", "rs422", "transceiver", "interface", "industrial", "soic-8"]
+    description "Half-Duplex RS-485 Differential Bus Transceiver (SOIC-8: MAX485 / SP3485 / THVD1450)"
+    default-pkg "SOIC-8"
+    recommended-pkgs ["SOIC-8"]
+    field ref at (0, 6.2) anchor=bottom-center
+    field value at (0, -6.2) anchor=top-center
+    rect from (-5, -5) to (5, 5) fill=bg
+    pin 1 at (-7, 3) name="RO" side=left len=2 type=out
+    pin 2 at (-7, 1) name="RE_N" side=left len=2 type=in inverted
+    pin 3 at (-7, -1) name="DE" side=left len=2 type=in
+    pin 4 at (-7, -3) name="DI" side=left len=2 type=in
+    pin 8 at (7, 3) name="VCC" side=right len=2 type=power-in
+    pin 6 at (7, 1) name="A" side=right len=2 type=io
+    pin 7 at (7, -1) name="B" side=right len=2 type=io
+    pin 5 at (7, -3) name="GND" side=right len=2 type=power-in
+    prop vcc=3.3V
+    prop data-rate="10Mbps"
+}

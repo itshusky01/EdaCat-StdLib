@@ -1,0 +1,281 @@
+// EdaCat Standard Library — Standard IC SMD Packages (strict .pkg.aeda)
+// IPC-7351B nominal land patterns: all pad-to-pad gaps >= 0.20mm, silkscreen strictly outside pads,
+// and exposed thermal pads equipped with windowed stencil paste grids (65% coverage).
+
+package SOIC-8 {
+    description "SOIC-8 narrow-body IC (3.9x4.9mm, 1.27mm pitch)"
+    category "Packages/IC/SOIC"
+    tags ["smd", "soic", "soic-8", "ic"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, 1.905mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, 0.635mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, -0.635mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 4 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, -1.905mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 5 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, -1.905mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 6 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, -0.635mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 7 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, 0.635mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 8 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, 1.905mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    graphic line on F.SilkS from (-1.60mm, 2.55mm) to (1.60mm, 2.55mm) width=0.12mm
+    graphic line on F.SilkS from (-1.60mm, -2.55mm) to (1.60mm, -2.55mm) width=0.12mm
+    graphic circle on F.SilkS at (-3.95mm, 1.905mm) r=0.18mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(3.9mm, 4.9mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(7.6mm, 5.7mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 3.15mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -3.15mm) anchor=top-center visible=false
+}
+
+package SOIC-16 {
+    description "SOIC-16 narrow-body IC (3.9x9.9mm, 1.27mm pitch)"
+    category "Packages/IC/SOIC"
+    tags ["smd", "soic", "soic-16", "ic"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, 4.445mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, 3.175mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, 1.905mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 4 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, 0.635mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 5 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, -0.635mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 6 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, -1.905mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 7 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, -3.175mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 8 smd on [F.Cu, F.Mask, F.Paste] at (-2.70mm, -4.445mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 9 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, -4.445mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 10 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, -3.175mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 11 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, -1.905mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 12 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, -0.635mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 13 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, 0.635mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 14 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, 1.905mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 15 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, 3.175mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    pad 16 smd on [F.Cu, F.Mask, F.Paste] at (2.70mm, 4.445mm) size=(1.55mm, 0.60mm) shape=roundrect corner-ratio=25%
+    graphic line on F.SilkS from (-1.60mm, 5.15mm) to (1.60mm, 5.15mm) width=0.12mm
+    graphic line on F.SilkS from (-1.60mm, -5.15mm) to (1.60mm, -5.15mm) width=0.12mm
+    graphic circle on F.SilkS at (-3.95mm, 4.445mm) r=0.18mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(3.9mm, 9.9mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(7.6mm, 10.8mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 5.75mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -5.75mm) anchor=top-center visible=false
+}
+
+package TSSOP-16 {
+    description "TSSOP-16 IC (4.4x5.0mm, 0.65mm pitch)"
+    category "Packages/IC/TSSOP"
+    tags ["smd", "tssop", "tssop-16", "ic"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-2.90mm, 2.275mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (-2.90mm, 1.625mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (-2.90mm, 0.975mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 4 smd on [F.Cu, F.Mask, F.Paste] at (-2.90mm, 0.325mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 5 smd on [F.Cu, F.Mask, F.Paste] at (-2.90mm, -0.325mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 6 smd on [F.Cu, F.Mask, F.Paste] at (-2.90mm, -0.975mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 7 smd on [F.Cu, F.Mask, F.Paste] at (-2.90mm, -1.625mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 8 smd on [F.Cu, F.Mask, F.Paste] at (-2.90mm, -2.275mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 9 smd on [F.Cu, F.Mask, F.Paste] at (2.90mm, -2.275mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 10 smd on [F.Cu, F.Mask, F.Paste] at (2.90mm, -1.625mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 11 smd on [F.Cu, F.Mask, F.Paste] at (2.90mm, -0.975mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 12 smd on [F.Cu, F.Mask, F.Paste] at (2.90mm, -0.325mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 13 smd on [F.Cu, F.Mask, F.Paste] at (2.90mm, 0.325mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 14 smd on [F.Cu, F.Mask, F.Paste] at (2.90mm, 0.975mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 15 smd on [F.Cu, F.Mask, F.Paste] at (2.90mm, 1.625mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    pad 16 smd on [F.Cu, F.Mask, F.Paste] at (2.90mm, 2.275mm) size=(1.50mm, 0.40mm) shape=roundrect corner-ratio=25%
+    graphic line on F.SilkS from (-1.80mm, 2.80mm) to (1.80mm, 2.80mm) width=0.12mm
+    graphic line on F.SilkS from (-1.80mm, -2.80mm) to (1.80mm, -2.80mm) width=0.12mm
+    graphic circle on F.SilkS at (-4.10mm, 2.275mm) r=0.18mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(4.4mm, 5.0mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(8.0mm, 6.0mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 3.35mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -3.35mm) anchor=top-center visible=false
+}
+
+package QFN-16_3x3_EP {
+    description "QFN-16 3x3mm 0.5mm pitch with 1.65x1.65mm exposed thermal pad"
+    category "Packages/IC/QFN"
+    tags ["smd", "qfn", "qfn-16", "ep", "ic"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-1.45mm, 0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (-1.45mm, 0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (-1.45mm, -0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 4 smd on [F.Cu, F.Mask, F.Paste] at (-1.45mm, -0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 5 smd on [F.Cu, F.Mask, F.Paste] at (-0.75mm, -1.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 6 smd on [F.Cu, F.Mask, F.Paste] at (-0.25mm, -1.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 7 smd on [F.Cu, F.Mask, F.Paste] at (0.25mm, -1.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 8 smd on [F.Cu, F.Mask, F.Paste] at (0.75mm, -1.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 9 smd on [F.Cu, F.Mask, F.Paste] at (1.45mm, -0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 10 smd on [F.Cu, F.Mask, F.Paste] at (1.45mm, -0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 11 smd on [F.Cu, F.Mask, F.Paste] at (1.45mm, 0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 12 smd on [F.Cu, F.Mask, F.Paste] at (1.45mm, 0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 13 smd on [F.Cu, F.Mask, F.Paste] at (0.75mm, 1.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 14 smd on [F.Cu, F.Mask, F.Paste] at (0.25mm, 1.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 15 smd on [F.Cu, F.Mask, F.Paste] at (-0.25mm, 1.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 16 smd on [F.Cu, F.Mask, F.Paste] at (-0.75mm, 1.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad EP smd on [F.Cu, F.Mask, F.Paste] at (0mm, 0mm) size=(1.65mm, 1.65mm) shape=rect paste-mode=grid paste-grid=(2, 2) paste-ratio=65%
+    graphic line on F.SilkS from (-1.60mm, 1.35mm) to (-1.60mm, 1.60mm) width=0.12mm
+    graphic line on F.SilkS from (-1.60mm, 1.60mm) to (-1.35mm, 1.60mm) width=0.12mm
+    graphic line on F.SilkS from (1.60mm, 1.35mm) to (1.60mm, 1.60mm) width=0.12mm
+    graphic line on F.SilkS from (1.60mm, 1.60mm) to (1.35mm, 1.60mm) width=0.12mm
+    graphic line on F.SilkS from (-1.60mm, -1.35mm) to (-1.60mm, -1.60mm) width=0.12mm
+    graphic line on F.SilkS from (-1.60mm, -1.60mm) to (-1.35mm, -1.60mm) width=0.12mm
+    graphic line on F.SilkS from (1.60mm, -1.35mm) to (1.60mm, -1.60mm) width=0.12mm
+    graphic line on F.SilkS from (1.60mm, -1.60mm) to (1.35mm, -1.60mm) width=0.12mm
+    graphic circle on F.SilkS at (-2.25mm, 0.75mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(3.0mm, 3.0mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(4.4mm, 4.4mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 2.55mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -2.55mm) anchor=top-center visible=false
+}
+
+package QFN-24_4x4_EP {
+    description "QFN-24 4x4mm 0.5mm pitch with 2.6x2.6mm exposed thermal pad"
+    category "Packages/IC/QFN"
+    tags ["smd", "qfn", "qfn-24", "ep", "ic"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-1.95mm, 1.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (-1.95mm, 0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (-1.95mm, 0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 4 smd on [F.Cu, F.Mask, F.Paste] at (-1.95mm, -0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 5 smd on [F.Cu, F.Mask, F.Paste] at (-1.95mm, -0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 6 smd on [F.Cu, F.Mask, F.Paste] at (-1.95mm, -1.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 7 smd on [F.Cu, F.Mask, F.Paste] at (-1.25mm, -1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 8 smd on [F.Cu, F.Mask, F.Paste] at (-0.75mm, -1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 9 smd on [F.Cu, F.Mask, F.Paste] at (-0.25mm, -1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 10 smd on [F.Cu, F.Mask, F.Paste] at (0.25mm, -1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 11 smd on [F.Cu, F.Mask, F.Paste] at (0.75mm, -1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 12 smd on [F.Cu, F.Mask, F.Paste] at (1.25mm, -1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 13 smd on [F.Cu, F.Mask, F.Paste] at (1.95mm, -1.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 14 smd on [F.Cu, F.Mask, F.Paste] at (1.95mm, -0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 15 smd on [F.Cu, F.Mask, F.Paste] at (1.95mm, -0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 16 smd on [F.Cu, F.Mask, F.Paste] at (1.95mm, 0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 17 smd on [F.Cu, F.Mask, F.Paste] at (1.95mm, 0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 18 smd on [F.Cu, F.Mask, F.Paste] at (1.95mm, 1.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 19 smd on [F.Cu, F.Mask, F.Paste] at (1.25mm, 1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 20 smd on [F.Cu, F.Mask, F.Paste] at (0.75mm, 1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 21 smd on [F.Cu, F.Mask, F.Paste] at (0.25mm, 1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 22 smd on [F.Cu, F.Mask, F.Paste] at (-0.25mm, 1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 23 smd on [F.Cu, F.Mask, F.Paste] at (-0.75mm, 1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 24 smd on [F.Cu, F.Mask, F.Paste] at (-1.25mm, 1.95mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad EP smd on [F.Cu, F.Mask, F.Paste] at (0mm, 0mm) size=(2.60mm, 2.60mm) shape=rect paste-mode=grid paste-grid=(2, 2) paste-ratio=65%
+    graphic line on F.SilkS from (-2.10mm, 1.80mm) to (-2.10mm, 2.10mm) width=0.12mm
+    graphic line on F.SilkS from (-2.10mm, 2.10mm) to (-1.80mm, 2.10mm) width=0.12mm
+    graphic line on F.SilkS from (2.10mm, 1.80mm) to (2.10mm, 2.10mm) width=0.12mm
+    graphic line on F.SilkS from (2.10mm, 2.10mm) to (1.80mm, 2.10mm) width=0.12mm
+    graphic line on F.SilkS from (-2.10mm, -1.80mm) to (-2.10mm, -2.10mm) width=0.12mm
+    graphic line on F.SilkS from (-2.10mm, -2.10mm) to (-1.80mm, -2.10mm) width=0.12mm
+    graphic line on F.SilkS from (2.10mm, -1.80mm) to (2.10mm, -2.10mm) width=0.12mm
+    graphic line on F.SilkS from (2.10mm, -2.10mm) to (1.80mm, -2.10mm) width=0.12mm
+    graphic circle on F.SilkS at (-2.75mm, 1.25mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(4.0mm, 4.0mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(5.4mm, 5.4mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 3.05mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -3.05mm) anchor=top-center visible=false
+}
+
+package QFN-32_5x5_EP {
+    description "QFN-32 5x5mm 0.5mm pitch with 3.4x3.4mm exposed thermal pad"
+    category "Packages/IC/QFN"
+    tags ["smd", "qfn", "qfn-32", "ep", "ic", "mcu"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-2.45mm, 1.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (-2.45mm, 1.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (-2.45mm, 0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 4 smd on [F.Cu, F.Mask, F.Paste] at (-2.45mm, 0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 5 smd on [F.Cu, F.Mask, F.Paste] at (-2.45mm, -0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 6 smd on [F.Cu, F.Mask, F.Paste] at (-2.45mm, -0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 7 smd on [F.Cu, F.Mask, F.Paste] at (-2.45mm, -1.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 8 smd on [F.Cu, F.Mask, F.Paste] at (-2.45mm, -1.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 9 smd on [F.Cu, F.Mask, F.Paste] at (-1.75mm, -2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 10 smd on [F.Cu, F.Mask, F.Paste] at (-1.25mm, -2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 11 smd on [F.Cu, F.Mask, F.Paste] at (-0.75mm, -2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 12 smd on [F.Cu, F.Mask, F.Paste] at (-0.25mm, -2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 13 smd on [F.Cu, F.Mask, F.Paste] at (0.25mm, -2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 14 smd on [F.Cu, F.Mask, F.Paste] at (0.75mm, -2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 15 smd on [F.Cu, F.Mask, F.Paste] at (1.25mm, -2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 16 smd on [F.Cu, F.Mask, F.Paste] at (1.75mm, -2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 17 smd on [F.Cu, F.Mask, F.Paste] at (2.45mm, -1.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 18 smd on [F.Cu, F.Mask, F.Paste] at (2.45mm, -1.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 19 smd on [F.Cu, F.Mask, F.Paste] at (2.45mm, -0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 20 smd on [F.Cu, F.Mask, F.Paste] at (2.45mm, -0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 21 smd on [F.Cu, F.Mask, F.Paste] at (2.45mm, 0.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 22 smd on [F.Cu, F.Mask, F.Paste] at (2.45mm, 0.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 23 smd on [F.Cu, F.Mask, F.Paste] at (2.45mm, 1.25mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 24 smd on [F.Cu, F.Mask, F.Paste] at (2.45mm, 1.75mm) size=(0.80mm, 0.28mm) shape=roundrect corner-ratio=25%
+    pad 25 smd on [F.Cu, F.Mask, F.Paste] at (1.75mm, 2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 26 smd on [F.Cu, F.Mask, F.Paste] at (1.25mm, 2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 27 smd on [F.Cu, F.Mask, F.Paste] at (0.75mm, 2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 28 smd on [F.Cu, F.Mask, F.Paste] at (0.25mm, 2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 29 smd on [F.Cu, F.Mask, F.Paste] at (-0.25mm, 2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 30 smd on [F.Cu, F.Mask, F.Paste] at (-0.75mm, 2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 31 smd on [F.Cu, F.Mask, F.Paste] at (-1.25mm, 2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad 32 smd on [F.Cu, F.Mask, F.Paste] at (-1.75mm, 2.45mm) size=(0.28mm, 0.80mm) shape=roundrect corner-ratio=25%
+    pad EP smd on [F.Cu, F.Mask, F.Paste] at (0mm, 0mm) size=(3.40mm, 3.40mm) shape=rect paste-mode=grid paste-grid=(3, 3) paste-ratio=65%
+    graphic line on F.SilkS from (-2.60mm, 2.30mm) to (-2.60mm, 2.60mm) width=0.12mm
+    graphic line on F.SilkS from (-2.60mm, 2.60mm) to (-2.30mm, 2.60mm) width=0.12mm
+    graphic line on F.SilkS from (2.60mm, 2.30mm) to (2.60mm, 2.60mm) width=0.12mm
+    graphic line on F.SilkS from (2.60mm, 2.60mm) to (2.30mm, 2.60mm) width=0.12mm
+    graphic line on F.SilkS from (-2.60mm, -2.30mm) to (-2.60mm, -2.60mm) width=0.12mm
+    graphic line on F.SilkS from (-2.60mm, -2.60mm) to (-2.30mm, -2.60mm) width=0.12mm
+    graphic line on F.SilkS from (2.60mm, -2.30mm) to (2.60mm, -2.60mm) width=0.12mm
+    graphic line on F.SilkS from (2.60mm, -2.60mm) to (2.30mm, -2.60mm) width=0.12mm
+    graphic circle on F.SilkS at (-3.25mm, 1.75mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(5.0mm, 5.0mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(6.4mm, 6.4mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 3.55mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -3.55mm) anchor=top-center visible=false
+}
+
+package LQFP-48_7x7 {
+    description "LQFP-48 7x7mm 0.5mm pitch microcontroller / IC package"
+    category "Packages/IC/QFP"
+    tags ["smd", "lqfp", "lqfp-48", "qfp", "mcu"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, 2.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, 2.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, 1.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 4 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, 1.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 5 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, 0.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 6 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, 0.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 7 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, -0.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 8 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, -0.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 9 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, -1.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 10 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, -1.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 11 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, -2.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 12 smd on [F.Cu, F.Mask, F.Paste] at (-4.20mm, -2.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 13 smd on [F.Cu, F.Mask, F.Paste] at (-2.75mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 14 smd on [F.Cu, F.Mask, F.Paste] at (-2.25mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 15 smd on [F.Cu, F.Mask, F.Paste] at (-1.75mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 16 smd on [F.Cu, F.Mask, F.Paste] at (-1.25mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 17 smd on [F.Cu, F.Mask, F.Paste] at (-0.75mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 18 smd on [F.Cu, F.Mask, F.Paste] at (-0.25mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 19 smd on [F.Cu, F.Mask, F.Paste] at (0.25mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 20 smd on [F.Cu, F.Mask, F.Paste] at (0.75mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 21 smd on [F.Cu, F.Mask, F.Paste] at (1.25mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 22 smd on [F.Cu, F.Mask, F.Paste] at (1.75mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 23 smd on [F.Cu, F.Mask, F.Paste] at (2.25mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 24 smd on [F.Cu, F.Mask, F.Paste] at (2.75mm, -4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 25 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, -2.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 26 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, -2.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 27 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, -1.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 28 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, -1.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 29 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, -0.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 30 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, -0.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 31 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, 0.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 32 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, 0.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 33 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, 1.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 34 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, 1.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 35 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, 2.25mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 36 smd on [F.Cu, F.Mask, F.Paste] at (4.20mm, 2.75mm) size=(1.50mm, 0.30mm) shape=roundrect corner-ratio=25%
+    pad 37 smd on [F.Cu, F.Mask, F.Paste] at (2.75mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 38 smd on [F.Cu, F.Mask, F.Paste] at (2.25mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 39 smd on [F.Cu, F.Mask, F.Paste] at (1.75mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 40 smd on [F.Cu, F.Mask, F.Paste] at (1.25mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 41 smd on [F.Cu, F.Mask, F.Paste] at (0.75mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 42 smd on [F.Cu, F.Mask, F.Paste] at (0.25mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 43 smd on [F.Cu, F.Mask, F.Paste] at (-0.25mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 44 smd on [F.Cu, F.Mask, F.Paste] at (-0.75mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 45 smd on [F.Cu, F.Mask, F.Paste] at (-1.25mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 46 smd on [F.Cu, F.Mask, F.Paste] at (-1.75mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 47 smd on [F.Cu, F.Mask, F.Paste] at (-2.25mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    pad 48 smd on [F.Cu, F.Mask, F.Paste] at (-2.75mm, 4.20mm) size=(0.30mm, 1.50mm) shape=roundrect corner-ratio=25%
+    graphic line on F.SilkS from (-3.60mm, 3.25mm) to (-3.60mm, 3.60mm) width=0.12mm
+    graphic line on F.SilkS from (-3.60mm, 3.60mm) to (-3.25mm, 3.60mm) width=0.12mm
+    graphic line on F.SilkS from (3.60mm, 3.25mm) to (3.60mm, 3.60mm) width=0.12mm
+    graphic line on F.SilkS from (3.60mm, 3.60mm) to (3.25mm, 3.60mm) width=0.12mm
+    graphic line on F.SilkS from (-3.60mm, -3.25mm) to (-3.60mm, -3.60mm) width=0.12mm
+    graphic line on F.SilkS from (-3.60mm, -3.60mm) to (-3.25mm, -3.60mm) width=0.12mm
+    graphic line on F.SilkS from (3.60mm, -3.25mm) to (3.60mm, -3.60mm) width=0.12mm
+    graphic line on F.SilkS from (3.60mm, -3.60mm) to (3.25mm, -3.60mm) width=0.12mm
+    graphic circle on F.SilkS at (-5.40mm, 2.75mm) r=0.18mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(7.0mm, 7.0mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(10.5mm, 10.5mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 5.65mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -5.65mm) anchor=top-center visible=false
+}

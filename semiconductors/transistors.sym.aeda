@@ -1,0 +1,107 @@
+// EdaCat Standard Library — Discrete Transistor Symbols (strict 2-tier .sym.aeda)
+// Standard JEDEC SOT-23-3 pinouts with explicit TO-252-2 (DPAK) pin-to-pad remapping for power MOSFETs.
+
+symbol BJT_NPN {
+    prefix Q
+    category "Semiconductors/Transistor/BJT"
+    tags ["transistor", "bjt", "npn", "sot-23"]
+    description "NPN Bipolar Junction Transistor (SOT-23-3: 1=B, 2=E, 3=C)"
+    default-pkg "SOT-23-3"
+    recommended-pkgs ["SOT-23-3"]
+    pkg "SOT-23-3" map={ "1": "1", "2": "2", "3": "3" }
+    field ref at (2.8, 2.2) anchor=bottom-left
+    field value at (2.8, -2.2) anchor=top-left
+    pin 1 at (-4, 0) name="B" side=left len=2.5 type=in hide-name
+    pin 3 at (1, 4) name="C" side=top len=2 type=passive hide-name
+    pin 2 at (1, -4) name="E" side=bottom len=2 type=passive hide-name
+    circle at (0, 0) r=2.4 fill=bg
+    line from (-1.5, -1.5) to (-1.5, 1.5)
+    line from (-1.5, 0.7) to (1, 2)
+    line from (-1.5, -0.7) to (1, -2)
+    polyline (0.2, -1.15) -> (1, -2) -> (-0.1, -1.85) -> (0.2, -1.15) fill=outline
+    prop vceo=40V
+    prop ic-max=200mA
+}
+
+symbol BJT_PNP {
+    prefix Q
+    category "Semiconductors/Transistor/BJT"
+    tags ["transistor", "bjt", "pnp", "sot-23"]
+    description "PNP Bipolar Junction Transistor (SOT-23-3: 1=B, 2=E, 3=C)"
+    default-pkg "SOT-23-3"
+    recommended-pkgs ["SOT-23-3"]
+    pkg "SOT-23-3" map={ "1": "1", "2": "2", "3": "3" }
+    field ref at (2.8, 2.2) anchor=bottom-left
+    field value at (2.8, -2.2) anchor=top-left
+    pin 1 at (-4, 0) name="B" side=left len=2.5 type=in hide-name
+    pin 2 at (1, 4) name="E" side=top len=2 type=passive hide-name
+    pin 3 at (1, -4) name="C" side=bottom len=2 type=passive hide-name
+    circle at (0, 0) r=2.4 fill=bg
+    line from (-1.5, -1.5) to (-1.5, 1.5)
+    line from (-1.5, 0.7) to (1, 2)
+    line from (-1.5, -0.7) to (1, -2)
+    polyline (-1.1, 0.9) -> (-0.2, 1.8) -> (-0.4, 1.0) -> (-1.1, 0.9) fill=outline
+    prop vceo=40V
+    prop ic-max=200mA
+}
+
+symbol NMOS {
+    prefix Q
+    category "Semiconductors/Transistor/MOSFET"
+    tags ["transistor", "mosfet", "nmos", "n-channel", "sot-23", "dpak"]
+    description "N-Channel Enhancement Power MOSFET (SOT-23-3: 1=G, 2=S, 3=D; TO-252-2: 1=G, 2=D, 3=S)"
+    default-pkg "SOT-23-3"
+    recommended-pkgs ["SOT-23-3", "TO-252-2"]
+    pkg "SOT-23-3" map={ "1": "1", "2": "2", "3": "3" }
+    pkg "TO-252-2" map={ "1": "1", "3": "2", "2": "3" }
+    field ref at (2.8, 2.2) anchor=bottom-left
+    field value at (2.8, -2.2) anchor=top-left
+    pin 1 at (-4, 0) name="G" side=left len=2.5 type=in hide-name
+    pin 3 at (1, 4) name="D" side=top len=2 type=passive hide-name
+    pin 2 at (1, -4) name="S" side=bottom len=2 type=passive hide-name
+    circle at (0, 0) r=2.5 fill=bg
+    line from (-1.5, -1.4) to (-1.5, 1.4)
+    line from (-0.8, 0.9) to (-0.8, 1.7)
+    line from (-0.8, -0.4) to (-0.8, 0.4)
+    line from (-0.8, -1.7) to (-0.8, -0.9)
+    line from (-0.8, 1.3) to (1, 1.3)
+    line from (1, 1.3) to (1, 2)
+    line from (-0.8, 0) to (1, 0)
+    line from (1, 0) to (1, -2)
+    line from (-0.8, -1.3) to (1, -1.3)
+    polyline (-0.6, 0) -> (0.2, 0.4) -> (0.2, -0.4) -> (-0.6, 0) fill=outline
+    prop vds=30V
+    prop id-max=5A
+    prop rds-on=30mohm
+}
+
+symbol PMOS {
+    prefix Q
+    category "Semiconductors/Transistor/MOSFET"
+    tags ["transistor", "mosfet", "pmos", "p-channel", "sot-23", "dpak"]
+    description "P-Channel Enhancement Power MOSFET (SOT-23-3: 1=G, 2=S, 3=D; TO-252-2: 1=G, 2=D, 3=S)"
+    default-pkg "SOT-23-3"
+    recommended-pkgs ["SOT-23-3", "TO-252-2"]
+    pkg "SOT-23-3" map={ "1": "1", "2": "2", "3": "3" }
+    pkg "TO-252-2" map={ "1": "1", "3": "2", "2": "3" }
+    field ref at (2.8, 2.2) anchor=bottom-left
+    field value at (2.8, -2.2) anchor=top-left
+    pin 1 at (-4, 0) name="G" side=left len=2.5 type=in hide-name
+    pin 2 at (1, 4) name="S" side=top len=2 type=passive hide-name
+    pin 3 at (1, -4) name="D" side=bottom len=2 type=passive hide-name
+    circle at (0, 0) r=2.5 fill=bg
+    line from (-1.5, -1.4) to (-1.5, 1.4)
+    line from (-0.8, 0.9) to (-0.8, 1.7)
+    line from (-0.8, -0.4) to (-0.8, 0.4)
+    line from (-0.8, -1.7) to (-0.8, -0.9)
+    line from (-0.8, 1.3) to (1, 1.3)
+    line from (1, 1.3) to (1, 2)
+    line from (-0.8, 0) to (1, 0)
+    line from (1, 0) to (1, 1.3)
+    line from (-0.8, -1.3) to (1, -1.3)
+    line from (1, -1.3) to (1, -2)
+    polyline (0.4, 0) -> (-0.4, 0.4) -> (-0.4, -0.4) -> (0.4, 0) fill=outline
+    prop vds=30V
+    prop id-max=4A
+    prop rds-on=45mohm
+}

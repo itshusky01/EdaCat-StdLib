@@ -1,0 +1,36 @@
+// EdaCat Standard Library — SMD Crystal Packages (strict .pkg.aeda)
+// Pads 1 & 3 = Crystal terminals (X1, X2); Pads 2 & 4 = Lid / Case Ground.
+
+package Crystal_SMD_3225_4P {
+    description "3.2x2.5mm 4-pad SMD quartz crystal resonator"
+    category "Packages/Crystal"
+    tags ["smd", "crystal", "3225", "4-pin"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-1.1mm, -0.85mm) size=(1.2mm, 1.0mm) shape=roundrect corner-ratio=15%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (1.1mm, -0.85mm) size=(1.2mm, 1.0mm) shape=roundrect corner-ratio=15%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (1.1mm, 0.85mm) size=(1.2mm, 1.0mm) shape=roundrect corner-ratio=15%
+    pad 4 smd on [F.Cu, F.Mask, F.Paste] at (-1.1mm, 0.85mm) size=(1.2mm, 1.0mm) shape=roundrect corner-ratio=15%
+    graphic line on F.SilkS from (-1.6mm, 1.65mm) to (1.6mm, 1.65mm) width=0.12mm
+    graphic line on F.SilkS from (-1.6mm, -1.65mm) to (1.6mm, -1.65mm) width=0.12mm
+    graphic circle on F.SilkS at (-2.10mm, -0.85mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(3.2mm, 2.5mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(4.2mm, 3.5mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 2.15mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -2.15mm) anchor=top-center visible=false
+}
+
+package Crystal_SMD_2016_4P {
+    description "2.0x1.6mm 4-pad SMD quartz crystal resonator"
+    category "Packages/Crystal"
+    tags ["smd", "crystal", "2016", "4-pin"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-0.675mm, -0.525mm) size=(0.85mm, 0.7mm) shape=roundrect corner-ratio=15%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0.675mm, -0.525mm) size=(0.85mm, 0.7mm) shape=roundrect corner-ratio=15%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (0.675mm, 0.525mm) size=(0.85mm, 0.7mm) shape=roundrect corner-ratio=15%
+    pad 4 smd on [F.Cu, F.Mask, F.Paste] at (-0.675mm, 0.525mm) size=(0.85mm, 0.7mm) shape=roundrect corner-ratio=15%
+    graphic line on F.SilkS from (-1.0mm, 1.18mm) to (1.0mm, 1.18mm) width=0.12mm
+    graphic line on F.SilkS from (-1.0mm, -1.18mm) to (1.0mm, -1.18mm) width=0.12mm
+    graphic circle on F.SilkS at (-1.50mm, -0.525mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(2.0mm, 1.6mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(3.0mm, 2.6mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.70mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.70mm) anchor=top-center visible=false
+}

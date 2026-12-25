@@ -4,11 +4,11 @@ frame "default" size=A4 zones-x=6 zones-y=4 {
 
     title-block anchor=bottom-right width=100 height=16 {
         // Theme-adaptive background mask (hides underlying grid) + crisp outer border
-        rect (0, 0) .. (100, 16) stroke-width=1.2 fill="#00000000"
+        rect (0, 0)..(100, 16) stroke-width=1.2 fill=#00000000
 
         // EdaCat vector wordmark (from assets/edacat-logo-schematic-wordmark.svg)
         // Mark
-        path at (3.42, 3.32) closed fill="#38bdf8" {
+        path at (3.42, 3.32) closed fill=#38bdf8 {
             cubic (3.38, 2.87) -> (3.42, 2.38) -> (3.52, 2.11)
             cubic (3.59, 1.9) -> (3.82, 1.85) -> (4.01, 2.02)
             cubic (4.19, 2.19) -> (4.37, 2.36) -> (4.56, 2.53)
@@ -51,7 +51,7 @@ frame "default" size=A4 zones-x=6 zones-y=4 {
             cubic (13.13, 6.48) -> (12.74, 6.48) -> (12.35, 6.48)
         }
         // D (hole)
-        path at (13.09, 3.78) closed fill="#00000000" {
+        path at (13.09, 3.78) closed fill=#00000000 {
             cubic (13.09, 4.48) -> (13.09, 5.18) -> (13.09, 5.87)
             cubic (13.21, 5.87) -> (13.34, 5.87) -> (13.46, 5.87)
             cubic (13.78, 5.87) -> (14.03, 5.78) -> (14.21, 5.59)
@@ -72,7 +72,7 @@ frame "default" size=A4 zones-x=6 zones-y=4 {
             cubic (17.82, 4.28) -> (18.21, 5.38) -> (18.6, 6.48)
         }
         // A (hole)
-        path at (17.39, 5.17) closed fill="#00000000" {
+        path at (17.39, 5.17) closed fill=#00000000 {
             cubic (17.27, 4.8) -> (17.15, 4.44) -> (17.04, 4.07)
             cubic (17.01, 3.98) -> (16.99, 3.88) -> (16.98, 3.77)
             cubic (16.97, 3.77) -> (16.97, 3.77) -> (16.96, 3.77)
@@ -116,7 +116,7 @@ frame "default" size=A4 zones-x=6 zones-y=4 {
             cubic (25.01, 5.54) -> (25.01, 6.01) -> (25.01, 6.48)
         }
         // a (hole)
-        path at (24.32, 5.52) closed fill="#00000000" {
+        path at (24.32, 5.52) closed fill=#00000000 {
             cubic (24.32, 5.47) -> (24.32, 5.41) -> (24.32, 5.36)
             cubic (24.18, 5.38) -> (24.04, 5.4) -> (23.89, 5.42)
             cubic (23.66, 5.45) -> (23.54, 5.55) -> (23.54, 5.74)
@@ -154,23 +154,23 @@ frame "default" size=A4 zones-x=6 zones-y=4 {
         line (78, 10.7) -> (100, 10.7) stroke-width=0.7
 
         // Middle-top: Project Title
-        text "TITLE" at (32.0, 2.4) size=7.0 color="#7b8ba1" bold
+        text "TITLE" at (32.0, 2.4) size=7.0 color=#7b8ba1 bold
         text "{{title}}" at (32.0, 6.8) size=13.5 bold
 
         // Bottom row: Date, Sheet, Board
-        text "DATE" at (2.0, 11.4) size=7.0 color="#7b8ba1" bold
+        text "DATE" at (2.0, 11.4) size=7.0 color=#7b8ba1 bold
         text "{{date}}" at (2.0, 14.3) size=10.5
-        text "SHEET" at (32.0, 11.4) size=7.0 color="#7b8ba1" bold
+        text "SHEET" at (32.0, 11.4) size=7.0 color=#7b8ba1 bold
         text "{{sheet}}" at (32.0, 14.3) size=10.5 bold
-        text "BOARD" at (58.0, 11.4) size=7.0 color="#7b8ba1" bold
+        text "BOARD" at (58.0, 11.4) size=7.0 color=#7b8ba1 bold
         text "{{board}}" at (58.0, 14.3) size=10.5
 
         // Right meta column: Rev, Security, Page
-        text "REV" at (80.0, 3.2) size=7.0 color="#7b8ba1" bold
-        text "v{{version}}" at (98.0, 3.2) size=10.0 bold anchor=end
-        text "SEC" at (80.0, 8.5) size=7.0 color="#7b8ba1" bold
-        text "{{security}}" at (98.0, 8.5) size=9.5 color="#e06c75" bold anchor=end
-        text "PAGE" at (80.0, 13.8) size=7.0 color="#7b8ba1" bold
-        text "{{page}} / {{pages}}" at (98.0, 13.8) size=10.5 bold anchor=end
+        text "REV" at (80.0, 3.2) size=7.0 color=#7b8ba1 bold
+        text "v{{version}}" at (98.0, 3.2) size=10.0 bold anchor=middle-right
+        text "SEC" at (80.0, 8.5) size=7.0 color=#7b8ba1 bold
+        text "{{security}}" at (98.0, 8.5) size=9.5 color=#e06c75 bold anchor=middle-right
+        text "PAGE" at (80.0, 13.8) size=7.0 color=#7b8ba1 bold
+        text "{{page}} / {{pages}}" at (98.0, 13.8) size=10.5 bold anchor=middle-right
     }
 }

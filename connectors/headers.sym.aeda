@@ -1,0 +1,122 @@
+// EdaCat Standard Library — Connector & Test Point Symbols (strict 2-tier .sym.aeda)
+
+symbol CONN_1x2 {
+    prefix J
+    category "Connectors/Headers"
+    tags ["connector", "header", "2.54mm"]
+    default-pkg "HDR_1x2_2.54"
+    recommended-pkgs ["HDR_1x2_2.54", "JST_XH_2P"]
+    field ref at (0, 3.2) anchor=bottom-center
+    field value at (0, -3.2) anchor=top-center
+    rect from (-2, -2) to (2, 2) fill=bg
+    pin 1 at (4, 1) name="1" side=right len=2 type=passive
+    pin 2 at (4, -1) name="2" side=right len=2 type=passive
+}
+
+symbol "HDR_1x2_2.54" extends CONN_1x2 {
+    description "1x2 2.54mm Pin Header"
+    default-pkg "HDR_1x2_2.54"
+}
+
+symbol CONN_1x3 {
+    prefix J
+    category "Connectors/Headers"
+    tags ["connector", "header", "2.54mm", "jst"]
+    default-pkg "HDR_1x3_2.54"
+    recommended-pkgs ["HDR_1x3_2.54", "JST_XH_3P"]
+    field ref at (0, 4.2) anchor=bottom-center
+    field value at (0, -4.2) anchor=top-center
+    rect from (-2, -3) to (2, 3) fill=bg
+    pin 1 at (4, 2) name="1" side=right len=2 type=passive
+    pin 2 at (4, 0) name="2" side=right len=2 type=passive
+    pin 3 at (4, -2) name="3" side=right len=2 type=passive
+}
+
+symbol "HDR_1x3_2.54" extends CONN_1x3 {
+    description "1x3 2.54mm Pin Header"
+    default-pkg "HDR_1x3_2.54"
+}
+
+symbol CONN_1x4 {
+    prefix J
+    category "Connectors/Headers"
+    tags ["connector", "header", "2.54mm"]
+    default-pkg "HDR_1x4_2.54"
+    recommended-pkgs ["HDR_1x4_2.54", "JST_XH_4P"]
+    field ref at (0, 5.2) anchor=bottom-center
+    field value at (0, -5.2) anchor=top-center
+    rect from (-2, -4) to (2, 4) fill=bg
+    pin 1 at (4, 3) name="1" side=right len=2 type=passive
+    pin 2 at (4, 1) name="2" side=right len=2 type=passive
+    pin 3 at (4, -1) name="3" side=right len=2 type=passive
+    pin 4 at (4, -3) name="4" side=right len=2 type=passive
+}
+
+symbol "HDR_1x4_2.54" extends CONN_1x4 {
+    description "1x4 2.54mm Pin Header"
+    default-pkg "HDR_1x4_2.54"
+}
+
+symbol TEST_POINT bom=false pos=false mount=virtual {
+    prefix TP
+    category "Connectors/TestPoint"
+    tags ["testpoint", "probe"]
+    default-pkg "TP_1.5mm"
+    recommended-pkgs ["TP_1.5mm"]
+    field ref at (0, 1.8) anchor=bottom-center
+    field value at (0, -3.2) anchor=top-center visible=false
+    circle at (0, 0) r=0.8 fill=bg
+    pin 1 at (0, -2) name="1" side=bottom len=1.2 type=passive hide-name hide-num
+}
+
+symbol TestPoint extends TEST_POINT {
+    description "1.5mm SMD Circular Test Point"
+    default-pkg "TP_1.5mm"
+}
+
+symbol SWD_10P {
+    prefix J
+    category "Connectors/Debug"
+    tags ["connector", "swd", "jtag", "cortex", "debug", "1.27mm"]
+    description "10-Pin 1.27mm ARM Cortex SWD Debug Header"
+    default-pkg "SWD_2x5_1.27"
+    recommended-pkgs ["SWD_2x5_1.27"]
+    field ref at (0, 7.2) anchor=bottom-center
+    field value at (0, -7.2) anchor=top-center
+    rect from (-6, -6) to (6, 6) fill=bg
+    pin 1 at (-8, 4) name="VTREF" side=left len=2 type=power-in
+    pin 3 at (-8, 2) name="GND" side=left len=2 type=power-in
+    pin 5 at (-8, 0) name="GND" side=left len=2 type=power-in
+    pin 7 at (-8, -2) name="KEY" side=left len=2 type=nc
+    pin 9 at (-8, -4) name="GNDDetect" side=left len=2 type=power-in
+    pin 2 at (8, 4) name="SWDIO" side=right len=2 type=io
+    pin 4 at (8, 2) name="SWCLK" side=right len=2 type=in
+    pin 6 at (8, 0) name="SWO" side=right len=2 type=out
+    pin 8 at (8, -2) name="NC" side=right len=2 type=nc
+    pin 10 at (8, -4) name="NRST" side=right len=2 type=io
+}
+
+symbol USB_C_16P {
+    prefix J
+    category "Connectors/USB"
+    tags ["connector", "usb", "usb-c", "type-c", "16-pin"]
+    description "USB 2.0 Type-C 16-Pin Receptacle with Shield"
+    default-pkg "USB_C_16P"
+    recommended-pkgs ["USB_C_16P"]
+    field ref at (0, 9.2) anchor=bottom-center
+    field value at (0, -9.2) anchor=top-center
+    rect from (-6, -8) to (6, 8) fill=bg
+    pin A4B9 at (-8, 6) name="VBUS" side=left len=2 type=power-out
+    pin B4A9 at (-8, 4) name="VBUS" side=left len=2 type=power-out
+    pin A5 at (-8, 2) name="CC1" side=left len=2 type=io
+    pin B5 at (-8, 0) name="CC2" side=left len=2 type=io
+    pin A8 at (-8, -2) name="SBU1" side=left len=2 type=io
+    pin B8 at (-8, -4) name="SBU2" side=left len=2 type=io
+    pin A1B12 at (-8, -6) name="GND" side=left len=2 type=power-in
+    pin A6 at (8, 6) name="DP1" side=right len=2 type=io
+    pin A7 at (8, 4) name="DN1" side=right len=2 type=io
+    pin B6 at (8, 2) name="DP2" side=right len=2 type=io
+    pin B7 at (8, 0) name="DN2" side=right len=2 type=io
+    pin B1A12 at (8, -4) name="GND" side=right len=2 type=power-in
+    pin S1 at (8, -6) name="SHIELD" side=right len=2 type=passive
+}

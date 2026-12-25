@@ -1,0 +1,47 @@
+// EdaCat Standard Library — SMD Diode Packages (strict .pkg.aeda)
+// Pad 1 = Anode (left, -X), Pad 2 = Cathode (right, +X) with F.SilkS cathode polarity bar.
+
+package SOD-123 {
+    description "SOD-123 surface-mount diode"
+    category "Packages/Diode"
+    tags ["smd", "diode", "sod-123"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-1.65mm, 0mm) size=(0.9mm, 1.2mm) shape=roundrect corner-ratio=15%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (1.65mm, 0mm) size=(0.9mm, 1.2mm) shape=roundrect corner-ratio=15%
+    graphic line on F.SilkS from (-0.95mm, 0.95mm) to (0.95mm, 0.95mm) width=0.12mm
+    graphic line on F.SilkS from (-0.95mm, -0.95mm) to (0.95mm, -0.95mm) width=0.12mm
+    graphic line on F.SilkS from (2.40mm, -0.85mm) to (2.40mm, 0.85mm) width=0.15mm role="cathode"
+    graphic rect on F.Fab at (0mm, 0mm) size=(2.7mm, 1.6mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(4.9mm, 2.3mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.45mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.45mm) anchor=top-center visible=false
+}
+
+package SMA {
+    description "SMA (DO-214AC) surface-mount power / Schottky / TVS diode"
+    category "Packages/Diode"
+    tags ["smd", "diode", "sma", "do-214ac"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-2.0mm, 0mm) size=(1.6mm, 1.7mm) shape=roundrect corner-ratio=10%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (2.0mm, 0mm) size=(1.6mm, 1.7mm) shape=roundrect corner-ratio=10%
+    graphic line on F.SilkS from (-2.2mm, 1.45mm) to (2.2mm, 1.45mm) width=0.12mm
+    graphic line on F.SilkS from (-2.2mm, -1.45mm) to (2.2mm, -1.45mm) width=0.12mm
+    graphic line on F.SilkS from (3.15mm, -1.45mm) to (3.15mm, 1.45mm) width=0.15mm role="cathode"
+    graphic rect on F.Fab at (0mm, 0mm) size=(4.3mm, 2.6mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(6.4mm, 3.4mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 2.05mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -2.05mm) anchor=top-center visible=false
+}
+
+package SMB {
+    description "SMB (DO-214AA) surface-mount power / Schottky / TVS diode"
+    category "Packages/Diode"
+    tags ["smd", "diode", "smb", "do-214aa"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-2.15mm, 0mm) size=(1.7mm, 2.2mm) shape=roundrect corner-ratio=10%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (2.15mm, 0mm) size=(1.7mm, 2.2mm) shape=roundrect corner-ratio=10%
+    graphic line on F.SilkS from (-2.3mm, 1.95mm) to (2.3mm, 1.95mm) width=0.12mm
+    graphic line on F.SilkS from (-2.3mm, -1.95mm) to (2.3mm, -1.95mm) width=0.12mm
+    graphic line on F.SilkS from (3.35mm, -1.95mm) to (3.35mm, 1.95mm) width=0.15mm role="cathode"
+    graphic rect on F.Fab at (0mm, 0mm) size=(4.5mm, 3.6mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(6.8mm, 4.4mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 2.55mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -2.55mm) anchor=top-center visible=false
+}

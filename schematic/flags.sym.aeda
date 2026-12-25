@@ -1,0 +1,112 @@
+// EdaCat Standard Library — IEC/IEEE Power & Ground Flag Symbols (strict .sym.aeda)
+// Origin (0, 0) is the electrical wire attachment point; Y points upward.
+
+symbol FLAG_POWER mechanical=true {
+    prefix "#PWR"
+    category "Schematic/Flags"
+    tags ["power", "flag"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field net at (0, 1.45) anchor=center
+    line from (0, 0) to (0, 1.0)
+    line from (-0.75, 1.0) to (0.75, 1.0)
+}
+
+symbol FLAG_POWER_NEG mechanical=true {
+    prefix "#PWR"
+    category "Schematic/Flags"
+    tags ["power", "flag"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field net at (0, -2.35) anchor=center
+    line from (0, 0) to (0, -1.0)
+    line from (-0.75, -1.0) to (0.75, -1.0)
+}
+
+symbol FLAG_POWER_CIRCLE mechanical=true {
+    prefix "#PWR"
+    category "Schematic/Flags"
+    tags ["power", "flag"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field net at (0, 1.75) anchor=center
+    line from (0, 0) to (0, 0.75)
+    circle at (0, 1.12) r=0.37 fill=bg
+}
+
+symbol FLAG_GROUND mechanical=true {
+    prefix "#PWR"
+    category "Schematic/Flags"
+    tags ["ground", "flag"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field net at (0, -2.4) anchor=center
+    line from (0, 0) to (0, -0.8)
+    line from (-0.9, -0.8) to (0.9, -0.8)
+    line from (-0.6, -1.15) to (0.6, -1.15)
+    line from (-0.3, -1.5) to (0.3, -1.5)
+}
+
+symbol FLAG_GROUND_ANALOG mechanical=true {
+    prefix "#PWR"
+    category "Schematic/Flags"
+    tags ["ground", "analog", "flag"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field net at (0, -2.6) anchor=center
+    line from (0, 0) to (0, -0.75)
+    polyline (-0.85, -0.75) -> (0.85, -0.75) -> (0, -1.85) fill=bg
+}
+
+symbol FLAG_GROUND_POWER mechanical=true {
+    prefix "#PWR"
+    category "Schematic/Flags"
+    tags ["ground", "power", "flag"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field net at (0, -2.6) anchor=center
+    line from (0, 0) to (0, -0.75)
+    polyline (-0.85, -0.75) -> (0.85, -0.75) -> (0, -1.85) fill=outline
+}
+
+symbol FLAG_CHASSIS mechanical=true {
+    prefix "#PWR"
+    category "Schematic/Flags"
+    tags ["chassis", "ground", "flag"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field net at (0, -2.4) anchor=center
+    line from (0, 0) to (0, -0.8)
+    line from (-0.85, -0.8) to (0.85, -0.8)
+    line from (-0.85, -0.8) to (-1.25, -1.55)
+    line from (0, -0.8) to (-0.4, -1.55)
+    line from (0.85, -0.8) to (0.45, -1.55)
+}
+
+symbol FLAG_PROTECTIVE_EARTH mechanical=true {
+    prefix "#PWR"
+    category "Schematic/Flags"
+    tags ["earth", "pe", "flag"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field net at (0, -2.75) anchor=center
+    line from (0, 0) to (0, -0.75)
+    circle at (0, -1.15) r=0.95
+    line from (-0.65, -0.95) to (0.65, -0.95)
+    line from (-0.42, -1.25) to (0.42, -1.25)
+    line from (-0.20, -1.55) to (0.20, -1.55)
+}
+
+symbol FLAG_GROUND_CLEAN mechanical=true {
+    prefix "#PWR"
+    category "Schematic/Flags"
+    tags ["ground", "clean-earth", "flag"]
+    field ref at (0, 0) anchor=center visible=false
+    field value at (0, 0) anchor=center visible=false
+    field net at (0, -2.45) anchor=center
+    line from (0, 0) to (0, -0.85)
+    arc at (0, -1.05) r=1.05 start=20deg sweep=140deg
+    line from (-0.75, -0.85) to (0.75, -0.85)
+    line from (-0.50, -1.20) to (0.50, -1.20)
+    line from (-0.25, -1.55) to (0.25, -1.55)
+}

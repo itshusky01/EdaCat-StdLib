@@ -1,0 +1,90 @@
+// EdaCat Standard Library — SOT SMD Packages (strict .pkg.aeda)
+
+package SOT-23-3 {
+    description "SOT-23 3-pin transistor / regulator"
+    category "Packages/SOT"
+    tags ["smd", "sot-23", "transistor", "regulator"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-0.95mm, -1.1mm) size=(0.6mm, 0.9mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0.95mm, -1.1mm) size=(0.6mm, 0.9mm) shape=rect
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (0mm, 1.1mm) size=(0.6mm, 0.9mm) shape=rect
+    graphic line on F.SilkS from (-1.65mm, -0.45mm) to (-1.65mm, 0.45mm) width=0.12mm
+    graphic line on F.SilkS from (1.65mm, -0.45mm) to (1.65mm, 0.45mm) width=0.12mm
+    graphic line on F.SilkS from (-1.65mm, 0.45mm) to (-0.6mm, 0.45mm) width=0.12mm
+    graphic line on F.SilkS from (0.6mm, 0.45mm) to (1.65mm, 0.45mm) width=0.12mm
+    graphic circle on F.SilkS at (-1.65mm, -1.1mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(2.9mm, 1.3mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(3.9mm, 3.6mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 2.1mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -2.1mm) anchor=top-center visible=false
+}
+
+package SOT-223-3 {
+    description "SOT-223 3-pin + thermal tab regulator (AMS1117)"
+    category "Packages/SOT"
+    tags ["smd", "sot-223", "ldo", "regulator"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-2.3mm, -3.15mm) size=(1.0mm, 1.8mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0mm, -3.15mm) size=(1.0mm, 1.8mm) shape=rect
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (2.3mm, -3.15mm) size=(1.0mm, 1.8mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0mm, 3.15mm) size=(3.3mm, 1.8mm) shape=rect
+    graphic rect on F.SilkS at (0mm, 0mm) size=(6.6mm, 3.6mm) width=0.12mm
+    graphic circle on F.SilkS at (-3.35mm, -3.15mm) r=0.2mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(6.5mm, 3.5mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(7.4mm, 8.6mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 4.6mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -4.6mm) anchor=top-center visible=false
+}
+
+package SOT-23-5 {
+    description "SOT-23-5 5-pin LDO / OpAmp / logic IC (0.95mm pitch)"
+    category "Packages/SOT"
+    tags ["smd", "sot-23-5", "ldo", "opamp"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-0.95mm, -1.25mm) size=(0.6mm, 1.0mm) shape=roundrect corner-ratio=25%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0mm, -1.25mm) size=(0.6mm, 1.0mm) shape=roundrect corner-ratio=25%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (0.95mm, -1.25mm) size=(0.6mm, 1.0mm) shape=roundrect corner-ratio=25%
+    pad 4 smd on [F.Cu, F.Mask, F.Paste] at (0.95mm, 1.25mm) size=(0.6mm, 1.0mm) shape=roundrect corner-ratio=25%
+    pad 5 smd on [F.Cu, F.Mask, F.Paste] at (-0.95mm, 1.25mm) size=(0.6mm, 1.0mm) shape=roundrect corner-ratio=25%
+    graphic line on F.SilkS from (-1.65mm, -0.50mm) to (-1.65mm, 0.50mm) width=0.12mm
+    graphic line on F.SilkS from (1.65mm, -0.50mm) to (1.65mm, 0.50mm) width=0.12mm
+    graphic line on F.SilkS from (-0.35mm, 0.90mm) to (0.35mm, 0.90mm) width=0.12mm
+    graphic circle on F.SilkS at (-1.65mm, -1.25mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(2.9mm, 1.6mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(4.0mm, 4.1mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 2.35mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -2.35mm) anchor=top-center visible=false
+}
+
+package SOT-23-6 {
+    description "SOT-23-6 6-pin DC-DC / interface / dual-transistor IC (0.95mm pitch)"
+    category "Packages/SOT"
+    tags ["smd", "sot-23-6", "regulator", "ic"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-0.95mm, -1.25mm) size=(0.6mm, 1.0mm) shape=roundrect corner-ratio=25%
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0mm, -1.25mm) size=(0.6mm, 1.0mm) shape=roundrect corner-ratio=25%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (0.95mm, -1.25mm) size=(0.6mm, 1.0mm) shape=roundrect corner-ratio=25%
+    pad 4 smd on [F.Cu, F.Mask, F.Paste] at (0.95mm, 1.25mm) size=(0.6mm, 1.0mm) shape=roundrect corner-ratio=25%
+    pad 5 smd on [F.Cu, F.Mask, F.Paste] at (0mm, 1.25mm) size=(0.6mm, 1.0mm) shape=roundrect corner-ratio=25%
+    pad 6 smd on [F.Cu, F.Mask, F.Paste] at (-0.95mm, 1.25mm) size=(0.6mm, 1.0mm) shape=roundrect corner-ratio=25%
+    graphic line on F.SilkS from (-1.65mm, -0.50mm) to (-1.65mm, 0.50mm) width=0.12mm
+    graphic line on F.SilkS from (1.65mm, -0.50mm) to (1.65mm, 0.50mm) width=0.12mm
+    graphic circle on F.SilkS at (-1.65mm, -1.25mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(2.9mm, 1.6mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(4.0mm, 4.1mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 2.35mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -2.35mm) anchor=top-center visible=false
+}
+
+package TO-252-2 {
+    description "TO-252-2 (DPAK) power MOSFET / regulator with windowed thermal tab"
+    category "Packages/TO"
+    tags ["smd", "to-252", "dpak", "mosfet", "regulator"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-2.285mm, -4.60mm) size=(1.6mm, 3.0mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0mm, 1.65mm) size=(6.2mm, 6.2mm) shape=rect paste-mode=grid paste-grid=(3, 3) paste-ratio=65%
+    pad 3 smd on [F.Cu, F.Mask, F.Paste] at (2.285mm, -4.60mm) size=(1.6mm, 3.0mm) shape=rect
+    graphic line on F.SilkS from (-3.60mm, -2.80mm) to (-3.60mm, 4.75mm) width=0.12mm
+    graphic line on F.SilkS from (3.60mm, -2.80mm) to (3.60mm, 4.75mm) width=0.12mm
+    graphic line on F.SilkS from (-1.10mm, -2.80mm) to (1.10mm, -2.80mm) width=0.12mm
+    graphic circle on F.SilkS at (-3.60mm, -4.60mm) r=0.20mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab from (-3.30mm, -3.10mm) to (3.30mm, 3.10mm) width=0.1mm
+    graphic rect on F.CrtYd from (-4.10mm, -6.60mm) to (4.10mm, 5.30mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 5.65mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -6.95mm) anchor=top-center visible=false
+}

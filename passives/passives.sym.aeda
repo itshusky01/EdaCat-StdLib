@@ -1,0 +1,245 @@
+// EdaCat Standard Library — Passive Symbols (strict 2-tier .sym.aeda)
+// Pin coordinates represent external wire attachment tips; side points outward from body to tip.
+
+symbol R {
+    prefix R
+    category "Passives/Resistor"
+    tags ["resistor", "passive", "smd"]
+    default-pkg "R_0603"
+    recommended-pkgs ["R_0201", "R_0402", "R_0603", "R_0805", "R_1206", "R_1210", "R_2512", "0201", "0402", "0603", "0805", "1206", "1210", "2512"]
+    field ref at (0, 2.2) anchor=bottom-center
+    field value at (0, -2.2) anchor=top-center
+    pin 1 at (-4, 0) name="1" side=left len=2 type=passive hide-name hide-num
+    pin 2 at (4, 0) name="2" side=right len=2 type=passive hide-name hide-num
+    rect from (-2, -0.7) to (2, 0.7) fill=bg
+    prop power=62.5mW
+    prop tolerance=1%
+}
+
+symbol R_0402 extends R {
+    default-pkg "R_0402"
+    description "0402 SMD Chip Resistor"
+}
+
+symbol R_0603 extends R {
+    default-pkg "R_0603"
+    description "0603 SMD Chip Resistor"
+}
+
+symbol R_0805 extends R {
+    default-pkg "R_0805"
+    description "0805 SMD Chip Resistor"
+}
+
+symbol R_0201 extends R {
+    default-pkg "R_0201"
+    description "0201 SMD Chip Resistor"
+}
+
+symbol R_1206 extends R {
+    default-pkg "R_1206"
+    description "1206 SMD Chip Resistor"
+}
+
+symbol R_1210 extends R {
+    default-pkg "R_1210"
+    description "1210 SMD Chip Resistor"
+}
+
+symbol R_2512 extends R {
+    default-pkg "R_2512"
+    description "2512 High-Power / Shunt SMD Resistor"
+}
+
+symbol Resistor extends R {
+    description "Generic SMD Chip Resistor"
+}
+
+symbol C {
+    prefix C
+    category "Passives/Capacitor"
+    tags ["capacitor", "passive", "smd"]
+    default-pkg "C_0603"
+    recommended-pkgs ["C_0201", "C_0402", "C_0603", "C_0805", "C_1206", "C_1210", "C_2512", "0201", "0402", "0603", "0805", "1206", "1210", "2512"]
+    field ref at (0, 2.5) anchor=bottom-center
+    field value at (0, -2.5) anchor=top-center
+    pin 1 at (-3, 0) name="1" side=left len=2.55 type=passive hide-name hide-num
+    pin 2 at (3, 0) name="2" side=right len=2.55 type=passive hide-name hide-num
+    line from (-0.45, -1.3) to (-0.45, 1.3)
+    line from (0.45, -1.3) to (0.45, 1.3)
+    prop voltage=25V
+    prop tolerance=10%
+}
+
+symbol C_0402 extends C {
+    default-pkg "C_0402"
+    description "0402 SMD Ceramic Capacitor"
+}
+
+symbol C_0603 extends C {
+    default-pkg "C_0603"
+    description "0603 SMD Ceramic Capacitor"
+}
+
+symbol C_0805 extends C {
+    default-pkg "C_0805"
+    description "0805 SMD Ceramic Capacitor"
+}
+
+symbol C_0201 extends C {
+    default-pkg "C_0201"
+    description "0201 SMD Ceramic Capacitor"
+}
+
+symbol C_1210 extends C {
+    default-pkg "C_1210"
+    description "1210 SMD Ceramic Capacitor"
+}
+
+symbol C_2512 extends C {
+    default-pkg "C_2512"
+    description "2512 SMD Bulk Capacitor"
+}
+
+symbol Capacitor extends C {
+    description "Generic Non-Polarized Capacitor"
+}
+
+symbol C_POL {
+    prefix C
+    category "Passives/Capacitor"
+    tags ["capacitor", "polarized", "passive"]
+    default-pkg "C_1206"
+    recommended-pkgs ["C_1206", "C_1210", "C_2512"]
+    field ref at (0, 2.5) anchor=bottom-center
+    field value at (0, -2.5) anchor=top-center
+    pin 1 at (-3, 0) name="+" side=left len=2.55 type=passive hide-name hide-num
+    pin 2 at (3, 0) name="-" side=right len=2.55 type=passive hide-name hide-num
+    line from (-0.45, -1.3) to (-0.45, 1.3)
+    line from (0.45, -1.3) to (0.45, 1.3)
+    line from (-1.7, 1) to (-0.9, 1)
+    line from (-1.3, 0.6) to (-1.3, 1.4)
+    prop voltage=25V
+    prop esr=100mohm
+}
+
+symbol C_POL_1206 extends C_POL {
+    default-pkg "C_1206"
+    description "1206 Polarized Capacitor"
+}
+
+symbol Capacitor_Polarized extends C_POL {
+    description "Generic Polarized Capacitor"
+}
+
+symbol L {
+    prefix L
+    category "Passives/Inductor"
+    tags ["inductor", "passive", "smd"]
+    default-pkg "L_0603"
+    recommended-pkgs ["L_0402", "L_0603", "L_0805", "L_1206"]
+    field ref at (0, 2.0) anchor=bottom-center
+    field value at (0, -2.0) anchor=top-center
+    pin 1 at (-4, 0) name="1" side=left len=2 type=passive hide-name hide-num
+    pin 2 at (4, 0) name="2" side=right len=2 type=passive hide-name hide-num
+    arc at (-1.5, 0) r=0.5 start=0deg sweep=180deg
+    arc at (-0.5, 0) r=0.5 start=0deg sweep=180deg
+    arc at (0.5, 0) r=0.5 start=0deg sweep=180deg
+    arc at (1.5, 0) r=0.5 start=0deg sweep=180deg
+    prop isat=2A
+    prop dcr=50mohm
+    prop tolerance=20%
+}
+
+symbol L_0603 extends L {
+    default-pkg "L_0603"
+    description "0603 SMD Chip Inductor"
+}
+
+symbol Inductor extends L {
+    description "Generic Chip Inductor"
+}
+
+symbol Ferrite_Bead {
+    prefix FB
+    category "Passives/EMI"
+    tags ["ferrite", "bead", "emi", "filter", "passive", "smd"]
+    description "SMD EMI Suppression Ferrite Bead"
+    default-pkg "0603"
+    recommended-pkgs ["0402", "0603", "0805", "1206"]
+    field ref at (0, 2.2) anchor=bottom-center
+    field value at (0, -2.2) anchor=top-center
+    pin 1 at (-4, 0) name="1" side=left len=2 type=passive hide-name hide-num
+    pin 2 at (4, 0) name="2" side=right len=2 type=passive hide-name hide-num
+    rect from (-2, -0.7) to (2, 0.7) fill=bg
+    line from (-1.2, -0.7) to (1.2, 0.7)
+    prop impedance=600ohm
+    prop irated=1A
+    prop dcr=150mohm
+}
+
+symbol Crystal_4Pin {
+    prefix Y
+    category "Passives/Crystal"
+    tags ["crystal", "resonator", "clock", "4-pin", "smd"]
+    description "4-Pin SMD Quartz Crystal Resonator with Grounded Lid"
+    default-pkg "Crystal_SMD_3225_4P"
+    recommended-pkgs ["Crystal_SMD_3225_4P", "Crystal_SMD_2016_4P"]
+    field ref at (0, 2.5) anchor=bottom-center
+    field value at (0, -4.5) anchor=top-center
+    pin 1 at (-4, 0) name="X1" side=left len=2 type=passive hide-name
+    pin 3 at (4, 0) name="X2" side=right len=2 type=passive hide-name
+    pin 2 at (-1, -3) name="GND1" side=bottom len=1.5 type=passive hide-name
+    pin 4 at (1, -3) name="GND2" side=bottom len=1.5 type=passive hide-name
+    rect from (-0.6, -1.2) to (0.6, 1.2) fill=bg
+    line from (-1.2, -1.0) to (-1.2, 1.0)
+    line from (1.2, -1.0) to (1.2, 1.0)
+    line from (-2, 0) to (-1.2, 0)
+    line from (1.2, 0) to (2, 0)
+    line from (-1.2, -1.5) to (1.2, -1.5)
+    prop frequency=8MHz
+    prop load-cap=12pF
+}
+
+symbol D {
+    prefix D
+    category "Discrete/Diode"
+    tags ["diode", "semiconductor", "smd"]
+    default-pkg "SOD-323"
+    recommended-pkgs ["SOD-323", "SOD-123", "SMA", "SMB"]
+    field ref at (0, 2.2) anchor=bottom-center
+    field value at (0, -2.2) anchor=top-center
+    pin 1 at (-3, 0) name="A" side=left len=2 type=passive hide-name hide-num
+    pin 2 at (3, 0) name="K" side=right len=2 type=passive hide-name hide-num
+    polyline (-1, 1) -> (-1, -1) -> (1, 0) -> (-1, 1) fill=bg
+    line from (1, -1) to (1, 1)
+    prop vr=40V
+    prop if-max=1A
+}
+
+symbol D_SOD323 extends D {
+    default-pkg "SOD-323"
+    description "SOD-323 Small-Signal Diode"
+}
+
+symbol LED {
+    prefix LED
+    category "Optoelectronics/LED"
+    tags ["led", "diode", "smd"]
+    default-pkg "LED_0603"
+    recommended-pkgs ["LED_0402", "LED_0603", "LED_0805"]
+    field ref at (0, 3.0) anchor=bottom-center
+    field value at (0, -2.2) anchor=top-center
+    pin 1 at (-3, 0) name="A" side=left len=2 type=passive hide-name hide-num
+    pin 2 at (3, 0) name="K" side=right len=2 type=passive hide-name hide-num
+    polyline (-1, 1) -> (-1, -1) -> (1, 0) -> (-1, 1) fill=bg
+    line from (1, -1) to (1, 1)
+    line from (-0.2, 1.3) to (0.8, 2.3)
+    line from (0.6, 1) to (1.6, 2)
+    prop vf=2.1V
+}
+
+symbol LED_0603 extends LED {
+    default-pkg "LED_0603"
+    description "0603 SMD Light-Emitting Diode"
+}

@@ -1,0 +1,277 @@
+// EdaCat Standard Library — Standard Chip SMD Packages (strict .pkg.aeda)
+// All silkscreen artwork maintains clear margin outside copper pads; all packages include F.Fab, F.CrtYd, and fields.
+
+package R_0201 {
+    description "0201 (0603 metric) chip resistor"
+    category "Packages/Chip/Resistor"
+    tags ["smd", "0201", "resistor"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-0.27mm, 0mm) size=(0.34mm, 0.36mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0.27mm, 0mm) size=(0.34mm, 0.36mm) shape=rect
+    graphic line on F.SilkS from (-0.10mm, 0.42mm) to (0.10mm, 0.42mm) width=0.12mm
+    graphic line on F.SilkS from (-0.10mm, -0.42mm) to (0.10mm, -0.42mm) width=0.12mm
+    graphic rect on F.Fab at (0mm, 0mm) size=(0.6mm, 0.3mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(1.2mm, 0.8mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 0.85mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -0.85mm) anchor=top-center visible=false
+}
+
+package R_0402 {
+    description "0402 (1005 metric) chip resistor"
+    category "Packages/Chip/Resistor"
+    tags ["smd", "0402", "resistor"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-0.5mm, 0mm) size=(0.6mm, 0.6mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0.5mm, 0mm) size=(0.6mm, 0.6mm) shape=rect
+    graphic line on F.SilkS from (-0.15mm, 0.55mm) to (0.15mm, 0.55mm) width=0.12mm
+    graphic line on F.SilkS from (-0.15mm, -0.55mm) to (0.15mm, -0.55mm) width=0.12mm
+    graphic rect on F.Fab at (0mm, 0mm) size=(1.0mm, 0.5mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(2.1mm, 1.1mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.0mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.0mm) anchor=top-center visible=false
+}
+
+package R_0603 {
+    description "0603 (1608 metric) chip resistor"
+    category "Packages/Chip/Resistor"
+    tags ["smd", "0603", "resistor"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-0.8mm, 0mm) size=(0.9mm, 0.95mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0.8mm, 0mm) size=(0.9mm, 0.95mm) shape=rect
+    graphic line on F.SilkS from (-0.3mm, 0.75mm) to (0.3mm, 0.75mm) width=0.12mm
+    graphic line on F.SilkS from (-0.3mm, -0.75mm) to (0.3mm, -0.75mm) width=0.12mm
+    graphic rect on F.Fab at (0mm, 0mm) size=(1.6mm, 0.8mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(3.0mm, 1.5mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.25mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.25mm) anchor=top-center visible=false
+}
+
+package R_0805 {
+    description "0805 (2012 metric) chip resistor"
+    category "Packages/Chip/Resistor"
+    tags ["smd", "0805", "resistor"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-1.0mm, 0mm) size=(1.0mm, 1.3mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (1.0mm, 0mm) size=(1.0mm, 1.3mm) shape=rect
+    graphic line on F.SilkS from (-0.35mm, 0.95mm) to (0.35mm, 0.95mm) width=0.12mm
+    graphic line on F.SilkS from (-0.35mm, -0.95mm) to (0.35mm, -0.95mm) width=0.12mm
+    graphic rect on F.Fab at (0mm, 0mm) size=(2.0mm, 1.25mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(3.5mm, 1.9mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.45mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.45mm) anchor=top-center visible=false
+}
+
+package R_1206 {
+    description "1206 (3216 metric) chip resistor"
+    category "Packages/Chip/Resistor"
+    tags ["smd", "1206", "resistor"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-1.5mm, 0mm) size=(1.1mm, 1.7mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (1.5mm, 0mm) size=(1.1mm, 1.7mm) shape=rect
+    graphic line on F.SilkS from (-0.75mm, 1.15mm) to (0.75mm, 1.15mm) width=0.12mm
+    graphic line on F.SilkS from (-0.75mm, -1.15mm) to (0.75mm, -1.15mm) width=0.12mm
+    graphic rect on F.Fab at (0mm, 0mm) size=(3.2mm, 1.6mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(4.6mm, 2.3mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.65mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.65mm) anchor=top-center visible=false
+}
+
+package R_1210 {
+    description "1210 (3225 metric) chip resistor"
+    category "Packages/Chip/Resistor"
+    tags ["smd", "1210", "resistor"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-1.5mm, 0mm) size=(1.1mm, 2.6mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (1.5mm, 0mm) size=(1.1mm, 2.6mm) shape=rect
+    graphic line on F.SilkS from (-0.75mm, 1.60mm) to (0.75mm, 1.60mm) width=0.12mm
+    graphic line on F.SilkS from (-0.75mm, -1.60mm) to (0.75mm, -1.60mm) width=0.12mm
+    graphic rect on F.Fab at (0mm, 0mm) size=(3.2mm, 2.5mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(4.6mm, 3.2mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 2.10mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -2.10mm) anchor=top-center visible=false
+}
+
+package R_2512 {
+    description "2512 (6332 metric) high-power / shunt chip resistor"
+    category "Packages/Chip/Resistor"
+    tags ["smd", "2512", "resistor", "shunt"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-2.95mm, 0mm) size=(1.3mm, 3.3mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (2.95mm, 0mm) size=(1.3mm, 3.3mm) shape=rect
+    graphic line on F.SilkS from (-2.10mm, 1.95mm) to (2.10mm, 1.95mm) width=0.12mm
+    graphic line on F.SilkS from (-2.10mm, -1.95mm) to (2.10mm, -1.95mm) width=0.12mm
+    graphic rect on F.Fab at (0mm, 0mm) size=(6.3mm, 3.2mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(7.7mm, 3.9mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 2.45mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -2.45mm) anchor=top-center visible=false
+}
+
+package "0201" extends R_0201 {
+    description "0201 (0603 metric) generic chip passive"
+    category "Packages/Chip/Generic"
+    tags ["smd", "0201", "chip"]
+}
+
+package "0402" extends R_0402 {
+    description "0402 (1005 metric) generic chip passive"
+    category "Packages/Chip/Generic"
+    tags ["smd", "0402", "chip"]
+}
+
+package "0603" extends R_0603 {
+    description "0603 (1608 metric) generic chip passive"
+    category "Packages/Chip/Generic"
+    tags ["smd", "0603", "chip"]
+}
+
+package "0805" extends R_0805 {
+    description "0805 (2012 metric) generic chip passive"
+    category "Packages/Chip/Generic"
+    tags ["smd", "0805", "chip"]
+}
+
+package "1206" extends R_1206 {
+    description "1206 (3216 metric) generic chip passive"
+    category "Packages/Chip/Generic"
+    tags ["smd", "1206", "chip"]
+}
+
+package "1210" extends R_1210 {
+    description "1210 (3225 metric) generic chip passive"
+    category "Packages/Chip/Generic"
+    tags ["smd", "1210", "chip"]
+}
+
+package "2512" extends R_2512 {
+    description "2512 (6332 metric) generic chip passive"
+    category "Packages/Chip/Generic"
+    tags ["smd", "2512", "chip"]
+}
+
+package C_0201 extends R_0201 {
+    description "0201 (0603 metric) ceramic capacitor"
+    category "Packages/Chip/Capacitor"
+    tags ["smd", "0201", "capacitor"]
+}
+
+package C_0402 extends R_0402 {
+    description "0402 (1005 metric) ceramic capacitor"
+    category "Packages/Chip/Capacitor"
+    tags ["smd", "0402", "capacitor"]
+}
+
+package C_0603 extends R_0603 {
+    description "0603 (1608 metric) ceramic capacitor"
+    category "Packages/Chip/Capacitor"
+    tags ["smd", "0603", "capacitor"]
+}
+
+package C_0805 extends R_0805 {
+    description "0805 (2012 metric) ceramic capacitor"
+    category "Packages/Chip/Capacitor"
+    tags ["smd", "0805", "capacitor"]
+}
+
+package C_1206 {
+    description "1206 (3216 metric) capacitor"
+    category "Packages/Chip/Capacitor"
+    tags ["smd", "1206", "capacitor"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-1.5mm, 0mm) size=(1.1mm, 1.7mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (1.5mm, 0mm) size=(1.1mm, 1.7mm) shape=rect
+    graphic line on F.SilkS from (-0.75mm, 1.15mm) to (0.75mm, 1.15mm) width=0.12mm
+    graphic line on F.SilkS from (-0.75mm, -1.15mm) to (0.75mm, -1.15mm) width=0.12mm
+    graphic circle on F.SilkS at (-2.35mm, 0mm) r=0.12mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(3.2mm, 1.6mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(4.6mm, 2.3mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.65mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.65mm) anchor=top-center visible=false
+}
+
+package C_1210 extends R_1210 {
+    description "1210 (3225 metric) capacitor"
+    category "Packages/Chip/Capacitor"
+    tags ["smd", "1210", "capacitor"]
+}
+
+package C_2512 extends R_2512 {
+    description "2512 (6332 metric) bulk capacitor"
+    category "Packages/Chip/Capacitor"
+    tags ["smd", "2512", "capacitor"]
+}
+
+package L_0402 extends R_0402 {
+    description "0402 (1005 metric) chip inductor"
+    category "Packages/Chip/Inductor"
+    tags ["smd", "0402", "inductor"]
+}
+
+package L_0603 extends R_0603 {
+    description "0603 (1608 metric) chip inductor"
+    category "Packages/Chip/Inductor"
+    tags ["smd", "0603", "inductor"]
+}
+
+package L_0805 extends R_0805 {
+    description "0805 (2012 metric) chip inductor"
+    category "Packages/Chip/Inductor"
+    tags ["smd", "0805", "inductor"]
+}
+
+package L_1206 extends R_1206 {
+    description "1206 (3216 metric) chip inductor"
+    category "Packages/Chip/Inductor"
+    tags ["smd", "1206", "inductor"]
+}
+
+package SOD-323 {
+    description "SOD-323 small-signal diode"
+    category "Packages/Diode"
+    tags ["smd", "diode", "sod-323"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-1.1mm, 0mm) size=(0.7mm, 0.8mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (1.1mm, 0mm) size=(0.7mm, 0.8mm) shape=rect
+    graphic line on F.SilkS from (-0.55mm, 0.75mm) to (0.55mm, 0.75mm) width=0.12mm
+    graphic line on F.SilkS from (-0.55mm, -0.75mm) to (0.55mm, -0.75mm) width=0.12mm
+    graphic line on F.SilkS from (1.75mm, -0.65mm) to (1.75mm, 0.65mm) width=0.15mm role="cathode"
+    graphic rect on F.Fab at (0mm, 0mm) size=(1.7mm, 1.25mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(3.4mm, 1.8mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.25mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.25mm) anchor=top-center visible=false
+}
+
+package LED_0402 {
+    description "0402 (1005 metric) SMD LED"
+    category "Packages/Optoelectronics"
+    tags ["smd", "0402", "led"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-0.50mm, 0mm) size=(0.55mm, 0.55mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0.50mm, 0mm) size=(0.55mm, 0.55mm) shape=rect
+    graphic line on F.SilkS from (-0.15mm, 0.55mm) to (0.15mm, 0.55mm) width=0.12mm
+    graphic line on F.SilkS from (-0.15mm, -0.55mm) to (0.15mm, -0.55mm) width=0.12mm
+    graphic line on F.SilkS from (1.05mm, -0.35mm) to (1.05mm, 0.35mm) width=0.15mm role="cathode"
+    graphic rect on F.Fab at (0mm, 0mm) size=(1.0mm, 0.5mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(2.2mm, 1.2mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.00mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.00mm) anchor=top-center visible=false
+}
+
+package LED_0603 {
+    description "0603 (1608 metric) SMD LED"
+    category "Packages/Optoelectronics"
+    tags ["smd", "0603", "led"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-0.8mm, 0mm) size=(0.85mm, 0.9mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (0.8mm, 0mm) size=(0.85mm, 0.9mm) shape=rect
+    graphic line on F.SilkS from (-0.25mm, 0.75mm) to (0.25mm, 0.75mm) width=0.12mm
+    graphic line on F.SilkS from (-0.25mm, -0.75mm) to (0.25mm, -0.75mm) width=0.12mm
+    graphic line on F.SilkS from (1.55mm, -0.6mm) to (1.55mm, 0.6mm) width=0.15mm role="cathode"
+    graphic rect on F.Fab at (0mm, 0mm) size=(1.6mm, 0.8mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(3.1mm, 1.5mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.25mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.25mm) anchor=top-center visible=false
+}
+
+package LED_0805 {
+    description "0805 (2012 metric) SMD LED"
+    category "Packages/Optoelectronics"
+    tags ["smd", "0805", "led"]
+    pad 1 smd on [F.Cu, F.Mask, F.Paste] at (-1.00mm, 0mm) size=(0.95mm, 1.25mm) shape=rect
+    pad 2 smd on [F.Cu, F.Mask, F.Paste] at (1.00mm, 0mm) size=(0.95mm, 1.25mm) shape=rect
+    graphic line on F.SilkS from (-0.35mm, 0.95mm) to (0.35mm, 0.95mm) width=0.12mm
+    graphic line on F.SilkS from (-0.35mm, -0.95mm) to (0.35mm, -0.95mm) width=0.12mm
+    graphic line on F.SilkS from (1.80mm, -0.70mm) to (1.80mm, 0.70mm) width=0.15mm role="cathode"
+    graphic rect on F.Fab at (0mm, 0mm) size=(2.0mm, 1.25mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(3.7mm, 2.0mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.45mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.45mm) anchor=top-center visible=false
+}

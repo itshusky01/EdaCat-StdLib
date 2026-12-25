@@ -1,44 +1,38 @@
-# EdaCat-StdLib
+# EdaCat-StdLib (2-Tier `.aeda` Standard Library)
 
-Official standard component, symbol, and footprint library for [EdaCat](https://github.com/itshusky01/EdaCat).
+Official standard symbol and physical package library for [EdaCat](https://github.com/itshusky01/EdaCat), written in strict **Ampheck Engineering DSL — Variant A (`.aeda`)**.
+
+## Two-Tier Library Model
+
+`EdaCat-StdLib` uses the unified two-tier model with **zero `.cmp` wrapper boilerplate**:
+
+- **`*.sym.aeda`**: Logical symbols, pins, field anchors, default/recommended packages, engineering `prop` parameters, and part-number derivatives via single-inheritance `extends` / `override`.
+- **`*.pkg.aeda`**: Physical PCB footprints with explicit process layers (`on [F.Cu, F.Mask, F.Paste]` / `on [*.Cu, F.Mask, B.Mask]`), silkscreen, pin-1 markers, `F.Fab` body outlines, `F.CrtYd` courtyards, and `field ref`/`field value` slots.
 
 ## Usage
 
-Add to your project's `edacat.toml`:
+Reference symbols and packages directly using the `@stdlib/...` namespace:
 
-```toml
-[dependencies]
-stdlib = { git = "https://github.com/itshusky01/EdaCat-StdLib.git", branch = "main" }
+```aeda
+part R1 ref @stdlib/passives/R at (10, 20) value="10k" pkg="R_0402"
+part C1 ref @stdlib/passives/C_0603 at (30, 20) value="100nF"
+part U1 ref @stdlib/power/AMS1117_3V3 at (50, 20)
 ```
 
-Then run:
+Validate the entire standard library with zero warnings using the built-in board-house DFM linter:
 
 ```bash
-edacat deps sync
-```
-
-Or mount as a Git submodule (recommended for production/industrial repos):
-
-```bash
-git submodule add https://github.com/itshusky01/EdaCat-StdLib.git vendor/stdlib
-```
-
-```toml
-[dependencies]
-stdlib = { path = "vendor/stdlib" }
-```
-
-Reference components and footprints using the `@stdlib/...` namespace:
-
-```ec
-part "R1" comp="@stdlib/passives/R_0603" x=20 y=20 value="10k"
-part "C1" comp="@stdlib/passives/C_0603" x=40 y=20 value="100nF"
-part "U1" comp="@stdlib/power/AMS1117_3V3" x=60 y=20
+edacat check-lib stdlib --strict
 ```
 
 ## Structure
 
-- `passives/` — Resistors (IEC & ANSI variants), Capacitors (ceramic & polarized), Inductors, Diodes, LEDs
-- `power/` — Common LDO regulators (`AMS1117_3V3`, `AMS1117_5V0`)
-- `connectors/` — 2.54 mm pin headers & 4-pin SWD debug header
-- `packages/smd/` — IPC-style SMD footprints (`0402`, `0603`, `0805`, `1206`, `SOD-323`, `SOT-23-3`, `SOT-223-3`, `HDR_1x2_2.54`, `HDR_1x4_2.54`)
+- `passives/passives.sym.aeda` — Resistors (`R`, `Resistor`, `R_0201`..`R_2512`), Capacitors (`C`, `Capacitor`, `C_0201`..`C_2512`, `C_POL`, `Capacitor_Polarized`), Inductors (`L`, `Inductor`, `L_0603`), EMI (`Ferrite_Bead`), Crystals (`Crystal_4Pin`), and canonical shorthands (`D`, `D_SOD323`, `LED`, `LED_0603`)
+- `semiconductors/diodes.sym.aeda` — Diodes (`Diode`, `Schottky`, `Zener`, `TVS_Bidirectional`, `LED_0402`, `LED_0805`)
+- `semiconductors/transistors.sym.aeda` — Discrete BJT & MOSFET transistors (`BJT_NPN`, `BJT_PNP`, `NMOS`, `PMOS`) with SOT-23-3 / TO-252-2 pin-to-pad mappings
+- `semiconductors/analog.sym.aeda` — Op-Amps (`OpAmp_Single`, multi-unit `OpAmp_Dual`) and differential transceivers (`CAN_Transceiver`, `RS485_Transceiver`)
+- `power/regulators.sym.aeda` — LDO & DC-DC regulators (`LDO_3PIN`, `AMS1117_3V3`, `AMS1117_5V0`, `LDO_5Pin_EN`, `Buck_Sync_8P`)
+- `connectors/headers.sym.aeda` — 2.54 mm headers & JST XH (`CONN_1x2`, `CONN_1x3`, `CONN_1x4`, `HDR_1x2_2.54`, `HDR_1x3_2.54`, `HDR_1x4_2.54`), Debug (`SWD_10P`), USB (`USB_C_16P`), and Test Points (`TEST_POINT`, `TestPoint`)
+- `schematic/flags.sym.aeda`, `ports.sym.aeda`, & `nettie.sym.aeda` — IEC/IEEE power/ground flags, hierarchical sheet ports, and bare-copper net ties
+- `packages/smd/` — IPC-7351 DFM-verified SMD and THT footprints (`chip.pkg.aeda`, `diodes.pkg.aeda`, `sot.pkg.aeda`, `ic.pkg.aeda`, `crystal.pkg.aeda`, `headers.pkg.aeda`, `nettie.pkg.aeda`)
+- `frame/` — Default drawing sheet frame & logo

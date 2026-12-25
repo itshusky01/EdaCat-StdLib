@@ -1,0 +1,158 @@
+// EdaCat Standard Library — Pin Header & Test Point Packages (strict .pkg.aeda)
+
+package "HDR_1x2_2.54" mount=tht {
+    description "1x2 2.54mm through-hole pin header"
+    category "Packages/Headers"
+    tags ["tht", "header", "2.54mm"]
+    pad 1 tht on [*.Cu, F.Mask, B.Mask] at (0mm, 0mm) size=(1.7mm, 1.7mm) shape=rect drill=1.0mm
+    pad 2 tht on [*.Cu, F.Mask, B.Mask] at (2.54mm, 0mm) size=(1.7mm, 1.7mm) shape=oval drill=1.0mm
+    graphic rect on F.SilkS from (-1.35mm, -1.35mm) to (3.89mm, 1.35mm) width=0.12mm
+    graphic circle on F.SilkS at (-1.75mm, 0mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab from (-1.27mm, -1.27mm) to (3.81mm, 1.27mm) width=0.1mm
+    graphic rect on F.CrtYd from (-1.8mm, -1.8mm) to (4.34mm, 1.8mm) width=0.05mm
+    field ref on F.SilkS at (1.27mm, 2.0mm) anchor=bottom-center
+    field value on F.Fab at (1.27mm, -2.0mm) anchor=top-center visible=false
+}
+
+package "HDR_1x4_2.54" mount=tht {
+    description "1x4 2.54mm through-hole pin header"
+    category "Packages/Headers"
+    tags ["tht", "header", "2.54mm"]
+    pad 1 tht on [*.Cu, F.Mask, B.Mask] at (0mm, 0mm) size=(1.7mm, 1.7mm) shape=rect drill=1.0mm
+    pad 2 tht on [*.Cu, F.Mask, B.Mask] at (2.54mm, 0mm) size=(1.7mm, 1.7mm) shape=oval drill=1.0mm
+    pad 3 tht on [*.Cu, F.Mask, B.Mask] at (5.08mm, 0mm) size=(1.7mm, 1.7mm) shape=oval drill=1.0mm
+    pad 4 tht on [*.Cu, F.Mask, B.Mask] at (7.62mm, 0mm) size=(1.7mm, 1.7mm) shape=oval drill=1.0mm
+    graphic rect on F.SilkS from (-1.35mm, -1.35mm) to (8.97mm, 1.35mm) width=0.12mm
+    graphic circle on F.SilkS at (-1.75mm, 0mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab from (-1.27mm, -1.27mm) to (8.89mm, 1.27mm) width=0.1mm
+    graphic rect on F.CrtYd from (-1.8mm, -1.8mm) to (9.42mm, 1.8mm) width=0.05mm
+    field ref on F.SilkS at (3.81mm, 2.0mm) anchor=bottom-center
+    field value on F.Fab at (3.81mm, -2.0mm) anchor=top-center visible=false
+}
+
+package "TP_1.5mm" bom=false pos=false {
+    description "1.5mm SMD circular test point pad"
+    category "Packages/TestPoint"
+    tags ["smd", "testpoint"]
+    pad 1 smd on [F.Cu, F.Mask] at (0mm, 0mm) size=(1.5mm, 1.5mm) shape=circle no-paste
+    graphic circle on F.SilkS at (0mm, 0mm) r=1.05mm width=0.12mm
+    graphic circle on F.Fab at (0mm, 0mm) r=0.75mm width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(2.6mm, 2.6mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 1.45mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -1.45mm) anchor=top-center visible=false
+}
+
+package "HDR_1x3_2.54" mount=tht {
+    description "1x3 2.54mm through-hole pin header"
+    category "Packages/Headers"
+    tags ["tht", "header", "2.54mm"]
+    pad 1 tht on [*.Cu, F.Mask, B.Mask] at (0mm, 0mm) size=(1.7mm, 1.7mm) shape=rect drill=1.0mm
+    pad 2 tht on [*.Cu, F.Mask, B.Mask] at (2.54mm, 0mm) size=(1.7mm, 1.7mm) shape=oval drill=1.0mm
+    pad 3 tht on [*.Cu, F.Mask, B.Mask] at (5.08mm, 0mm) size=(1.7mm, 1.7mm) shape=oval drill=1.0mm
+    graphic rect on F.SilkS from (-1.35mm, -1.35mm) to (6.43mm, 1.35mm) width=0.12mm
+    graphic circle on F.SilkS at (-1.75mm, 0mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab from (-1.27mm, -1.27mm) to (6.35mm, 1.27mm) width=0.1mm
+    graphic rect on F.CrtYd from (-1.8mm, -1.8mm) to (6.88mm, 1.8mm) width=0.05mm
+    field ref on F.SilkS at (2.54mm, 2.0mm) anchor=bottom-center
+    field value on F.Fab at (2.54mm, -2.0mm) anchor=top-center visible=false
+}
+
+package "SWD_2x5_1.27" mount=tht {
+    description "2x5 1.27mm pitch 10-pin ARM Cortex SWD debug header"
+    category "Packages/Headers"
+    tags ["tht", "swd", "cortex", "debug", "1.27mm"]
+    pad 1 tht on [*.Cu, F.Mask, B.Mask] at (-2.54mm, -0.635mm) size=(1.0mm, 1.0mm) shape=rect drill=0.65mm
+    pad 2 tht on [*.Cu, F.Mask, B.Mask] at (-2.54mm, 0.635mm) size=(1.0mm, 1.0mm) shape=circle drill=0.65mm
+    pad 3 tht on [*.Cu, F.Mask, B.Mask] at (-1.27mm, -0.635mm) size=(1.0mm, 1.0mm) shape=circle drill=0.65mm
+    pad 4 tht on [*.Cu, F.Mask, B.Mask] at (-1.27mm, 0.635mm) size=(1.0mm, 1.0mm) shape=circle drill=0.65mm
+    pad 5 tht on [*.Cu, F.Mask, B.Mask] at (0mm, -0.635mm) size=(1.0mm, 1.0mm) shape=circle drill=0.65mm
+    pad 6 tht on [*.Cu, F.Mask, B.Mask] at (0mm, 0.635mm) size=(1.0mm, 1.0mm) shape=circle drill=0.65mm
+    pad 7 tht on [*.Cu, F.Mask, B.Mask] at (1.27mm, -0.635mm) size=(1.0mm, 1.0mm) shape=circle drill=0.65mm
+    pad 8 tht on [*.Cu, F.Mask, B.Mask] at (1.27mm, 0.635mm) size=(1.0mm, 1.0mm) shape=circle drill=0.65mm
+    pad 9 tht on [*.Cu, F.Mask, B.Mask] at (2.54mm, -0.635mm) size=(1.0mm, 1.0mm) shape=circle drill=0.65mm
+    pad 10 tht on [*.Cu, F.Mask, B.Mask] at (2.54mm, 0.635mm) size=(1.0mm, 1.0mm) shape=circle drill=0.65mm
+    graphic rect on F.SilkS from (-3.45mm, -1.55mm) to (3.45mm, 1.55mm) width=0.12mm
+    graphic circle on F.SilkS at (-3.85mm, -0.635mm) r=0.18mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab at (0mm, 0mm) size=(6.7mm, 3.0mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(7.6mm, 4.0mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 2.35mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -2.35mm) anchor=top-center visible=false
+}
+
+package JST_XH_2P mount=tht {
+    description "JST XH 2-pin 2.50mm pitch shrouded vertical header (B2B-XH-A)"
+    category "Packages/Connectors/JST"
+    tags ["tht", "jst", "xh", "2.50mm", "connector"]
+    pad 1 tht on [*.Cu, F.Mask, B.Mask] at (0mm, 0mm) size=(1.7mm, 1.7mm) shape=rect drill=0.95mm
+    pad 2 tht on [*.Cu, F.Mask, B.Mask] at (2.50mm, 0mm) size=(1.7mm, 1.7mm) shape=circle drill=0.95mm
+    graphic rect on F.SilkS from (-2.55mm, -3.50mm) to (5.05mm, 2.45mm) width=0.12mm
+    graphic circle on F.SilkS at (-2.95mm, 0mm) r=0.20mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab from (-2.45mm, -3.40mm) to (4.95mm, 2.35mm) width=0.1mm
+    graphic rect on F.CrtYd from (-3.05mm, -4.00mm) to (5.55mm, 2.95mm) width=0.05mm
+    field ref on F.SilkS at (1.25mm, 3.25mm) anchor=bottom-center
+    field value on F.Fab at (1.25mm, -4.30mm) anchor=top-center visible=false
+}
+
+package JST_XH_3P mount=tht {
+    description "JST XH 3-pin 2.50mm pitch shrouded vertical header (B3B-XH-A)"
+    category "Packages/Connectors/JST"
+    tags ["tht", "jst", "xh", "2.50mm", "connector"]
+    pad 1 tht on [*.Cu, F.Mask, B.Mask] at (0mm, 0mm) size=(1.7mm, 1.7mm) shape=rect drill=0.95mm
+    pad 2 tht on [*.Cu, F.Mask, B.Mask] at (2.50mm, 0mm) size=(1.7mm, 1.7mm) shape=circle drill=0.95mm
+    pad 3 tht on [*.Cu, F.Mask, B.Mask] at (5.00mm, 0mm) size=(1.7mm, 1.7mm) shape=circle drill=0.95mm
+    graphic rect on F.SilkS from (-2.55mm, -3.50mm) to (7.55mm, 2.45mm) width=0.12mm
+    graphic circle on F.SilkS at (-2.95mm, 0mm) r=0.20mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab from (-2.45mm, -3.40mm) to (7.45mm, 2.35mm) width=0.1mm
+    graphic rect on F.CrtYd from (-3.05mm, -4.00mm) to (8.05mm, 2.95mm) width=0.05mm
+    field ref on F.SilkS at (2.50mm, 3.25mm) anchor=bottom-center
+    field value on F.Fab at (2.50mm, -4.30mm) anchor=top-center visible=false
+}
+
+package JST_XH_4P mount=tht {
+    description "JST XH 4-pin 2.50mm pitch shrouded vertical header (B4B-XH-A)"
+    category "Packages/Connectors/JST"
+    tags ["tht", "jst", "xh", "2.50mm", "connector"]
+    pad 1 tht on [*.Cu, F.Mask, B.Mask] at (0mm, 0mm) size=(1.7mm, 1.7mm) shape=rect drill=0.95mm
+    pad 2 tht on [*.Cu, F.Mask, B.Mask] at (2.50mm, 0mm) size=(1.7mm, 1.7mm) shape=circle drill=0.95mm
+    pad 3 tht on [*.Cu, F.Mask, B.Mask] at (5.00mm, 0mm) size=(1.7mm, 1.7mm) shape=circle drill=0.95mm
+    pad 4 tht on [*.Cu, F.Mask, B.Mask] at (7.50mm, 0mm) size=(1.7mm, 1.7mm) shape=circle drill=0.95mm
+    graphic rect on F.SilkS from (-2.55mm, -3.50mm) to (10.05mm, 2.45mm) width=0.12mm
+    graphic circle on F.SilkS at (-2.95mm, 0mm) r=0.20mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab from (-2.45mm, -3.40mm) to (9.95mm, 2.35mm) width=0.1mm
+    graphic rect on F.CrtYd from (-3.05mm, -4.00mm) to (10.55mm, 2.95mm) width=0.05mm
+    field ref on F.SilkS at (3.75mm, 3.25mm) anchor=bottom-center
+    field value on F.Fab at (3.75mm, -4.30mm) anchor=top-center visible=false
+}
+
+package USB_C_16P {
+    description "USB 2.0 Type-C 16-pin SMD receptacle with 4 THT slotted shield legs and 2 NPTH alignment pegs"
+    category "Packages/Connectors/USB"
+    tags ["smd", "usb", "usb-c", "type-c", "16-pin", "connector"]
+    pad A1B12 smd on [F.Cu, F.Mask, F.Paste] at (-3.20mm, 3.35mm) size=(0.60mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad A4B9 smd on [F.Cu, F.Mask, F.Paste] at (-2.40mm, 3.35mm) size=(0.50mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad B8 smd on [F.Cu, F.Mask, F.Paste] at (-1.75mm, 3.35mm) size=(0.30mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad A5 smd on [F.Cu, F.Mask, F.Paste] at (-1.25mm, 3.35mm) size=(0.30mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad B7 smd on [F.Cu, F.Mask, F.Paste] at (-0.75mm, 3.35mm) size=(0.30mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad A6 smd on [F.Cu, F.Mask, F.Paste] at (-0.25mm, 3.35mm) size=(0.30mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad A7 smd on [F.Cu, F.Mask, F.Paste] at (0.25mm, 3.35mm) size=(0.30mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad B6 smd on [F.Cu, F.Mask, F.Paste] at (0.75mm, 3.35mm) size=(0.30mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad A8 smd on [F.Cu, F.Mask, F.Paste] at (1.25mm, 3.35mm) size=(0.30mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad B5 smd on [F.Cu, F.Mask, F.Paste] at (1.75mm, 3.35mm) size=(0.30mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad B4A9 smd on [F.Cu, F.Mask, F.Paste] at (2.40mm, 3.35mm) size=(0.50mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad B1A12 smd on [F.Cu, F.Mask, F.Paste] at (3.20mm, 3.35mm) size=(0.60mm, 1.15mm) shape=roundrect corner-ratio=20%
+    pad NP1 npth on [*.Cu] at (-2.89mm, 2.05mm) size=(0.65mm, 0.65mm) shape=circle drill=0.65mm
+    pad NP2 npth on [*.Cu] at (2.89mm, 2.05mm) size=(0.65mm, 0.65mm) shape=circle drill=0.65mm
+    pad S1 tht on [*.Cu, F.Mask, B.Mask] at (-4.32mm, 2.60mm) size=(1.10mm, 2.00mm) shape=oval drill=0.60mm slot=1.30mm slot-rot=90deg
+    pad S1 tht on [*.Cu, F.Mask, B.Mask] at (4.32mm, 2.60mm) size=(1.10mm, 2.00mm) shape=oval drill=0.60mm slot=1.30mm slot-rot=90deg
+    pad S1 tht on [*.Cu, F.Mask, B.Mask] at (-4.32mm, -1.25mm) size=(1.10mm, 2.30mm) shape=oval drill=0.60mm slot=1.60mm slot-rot=90deg
+    pad S1 tht on [*.Cu, F.Mask, B.Mask] at (4.32mm, -1.25mm) size=(1.10mm, 2.30mm) shape=oval drill=0.60mm slot=1.60mm slot-rot=90deg
+    graphic line on F.SilkS from (-4.50mm, 0.25mm) to (-4.50mm, 1.25mm) width=0.12mm
+    graphic line on F.SilkS from (4.50mm, 0.25mm) to (4.50mm, 1.25mm) width=0.12mm
+    graphic line on F.SilkS from (-4.47mm, -3.55mm) to (4.47mm, -3.55mm) width=0.12mm
+    graphic line on F.SilkS from (-3.50mm, 4.25mm) to (3.50mm, 4.25mm) width=0.12mm
+    graphic circle on F.SilkS at (-3.85mm, 4.25mm) r=0.15mm width=0.12mm filled role="pin1"
+    graphic rect on F.Fab from (-4.47mm, -3.50mm) to (4.47mm, 3.85mm) width=0.1mm
+    graphic rect on F.CrtYd from (-5.40mm, -4.10mm) to (5.40mm, 4.65mm) width=0.05mm
+    field ref on F.SilkS at (0mm, 4.95mm) anchor=bottom-center
+    field value on F.Fab at (0mm, -4.45mm) anchor=top-center visible=false
+}

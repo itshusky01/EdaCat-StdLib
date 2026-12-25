@@ -1,0 +1,95 @@
+// EdaCat Standard Library — Semiconductor Diode Symbols (strict 2-tier .sym.aeda)
+// Note: canonical shorthand symbols D, D_SOD323, LED, LED_0603 remain in passives/passives.sym.aeda for backward compatibility.
+
+symbol Diode {
+    prefix D
+    category "Semiconductors/Diode"
+    tags ["diode", "rectifier", "semiconductor", "smd"]
+    description "General-Purpose Rectifier / Switching Diode"
+    default-pkg "SOD-123"
+    recommended-pkgs ["SOD-323", "SOD-123", "SMA", "SMB"]
+    field ref at (0, 2.2) anchor=bottom-center
+    field value at (0, -2.2) anchor=top-center
+    pin 1 at (-3, 0) name="A" side=left len=2 type=passive hide-name hide-num
+    pin 2 at (3, 0) name="K" side=right len=2 type=passive hide-name hide-num
+    polyline (-1, 1) -> (-1, -1) -> (1, 0) -> (-1, 1) fill=bg
+    line from (1, -1) to (1, 1)
+    prop vr=40V
+    prop if-max=1A
+}
+
+symbol Schottky {
+    prefix D
+    category "Semiconductors/Diode"
+    tags ["diode", "schottky", "rectifier", "power", "smd"]
+    description "Low-Forward-Voltage Schottky Barrier Diode"
+    default-pkg "SOD-123"
+    recommended-pkgs ["SOD-323", "SOD-123", "SMA", "SMB"]
+    field ref at (0, 2.2) anchor=bottom-center
+    field value at (0, -2.2) anchor=top-center
+    pin 1 at (-3, 0) name="A" side=left len=2 type=passive hide-name hide-num
+    pin 2 at (3, 0) name="K" side=right len=2 type=passive hide-name hide-num
+    polyline (-1, 1) -> (-1, -1) -> (1, 0) -> (-1, 1) fill=bg
+    polyline (1.4, 0.7) -> (1.4, 1) -> (1, 1) -> (1, -1) -> (0.6, -1) -> (0.6, -0.7)
+    prop vr=40V
+    prop vf=450mV
+    prop if-max=1A
+}
+
+symbol Zener {
+    prefix D
+    category "Semiconductors/Diode"
+    tags ["diode", "zener", "voltage-reference", "clamp", "smd"]
+    description "Zener Voltage Reference / Clamp Diode"
+    default-pkg "SOD-323"
+    recommended-pkgs ["SOD-323", "SOD-123", "SMA"]
+    field ref at (0, 2.2) anchor=bottom-center
+    field value at (0, -2.2) anchor=top-center
+    pin 1 at (-3, 0) name="A" side=left len=2 type=passive hide-name hide-num
+    pin 2 at (3, 0) name="K" side=right len=2 type=passive hide-name hide-num
+    polyline (-1, 1) -> (-1, -1) -> (1, 0) -> (-1, 1) fill=bg
+    polyline (0.6, 1.3) -> (1, 1) -> (1, -1) -> (1.4, -1.3)
+    prop vz=5.1V
+    prop power=500mW
+}
+
+symbol LED_0402 {
+    prefix LED
+    category "Optoelectronics/LED"
+    tags ["led", "diode", "0402", "smd"]
+    description "0402 SMD Light-Emitting Diode"
+    default-pkg "LED_0402"
+    recommended-pkgs ["LED_0402", "LED_0603", "LED_0805"]
+    field ref at (0, 3.0) anchor=bottom-center
+    field value at (0, -2.2) anchor=top-center
+    pin 1 at (-3, 0) name="A" side=left len=2 type=passive hide-name hide-num
+    pin 2 at (3, 0) name="K" side=right len=2 type=passive hide-name hide-num
+    polyline (-1, 1) -> (-1, -1) -> (1, 0) -> (-1, 1) fill=bg
+    line from (1, -1) to (1, 1)
+    line from (-0.2, 1.3) to (0.8, 2.3)
+    line from (0.6, 1) to (1.6, 2)
+    prop vf=2.1V
+}
+
+symbol LED_0805 extends LED_0402 {
+    default-pkg "LED_0805"
+    description "0805 SMD Light-Emitting Diode"
+}
+
+symbol TVS_Bidirectional {
+    prefix D
+    category "Semiconductors/Protection"
+    tags ["tvs", "esd", "protection", "bidirectional", "diode", "smd"]
+    description "Bidirectional Transient Voltage Suppressor (ESD / Surge TVS)"
+    default-pkg "SOD-323"
+    recommended-pkgs ["SOD-323", "SOD-123", "SMA", "SMB"]
+    field ref at (0, 2.2) anchor=bottom-center
+    field value at (0, -2.2) anchor=top-center
+    pin 1 at (-4, 0) name="1" side=left len=2 type=passive hide-name hide-num
+    pin 2 at (4, 0) name="2" side=right len=2 type=passive hide-name hide-num
+    polyline (-2, 1) -> (-2, -1) -> (0, 0) -> (-2, 1) fill=bg
+    polyline (2, 1) -> (2, -1) -> (0, 0) -> (2, 1) fill=bg
+    polyline (-0.4, 1.3) -> (0, 1) -> (0, -1) -> (0.4, -1.3)
+    prop vrwm=5V
+    prop vclamp=12V
+}

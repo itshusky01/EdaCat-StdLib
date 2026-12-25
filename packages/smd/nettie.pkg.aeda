@@ -1,0 +1,31 @@
+// EdaCat Standard Library — Bare-Copper Net-Tie Packages (strict .pkg.aeda)
+// Intentionally bridged copper pads exempted from LIB-DFM04 and PCB DRC_SHORT via 'net-tie [...]'; no solder paste.
+
+package "NetTie-2_SMD_0.5mm" bom=false pos=false {
+    description "2-pad 0.5mm bare-copper SMD net tie (star-ground bridge)"
+    category "Packages/NetTie"
+    tags ["net-tie", "smd", "bridge", "virtual"]
+    role net-tie
+    net-tie [1, 2]
+    pad 1 smd on [F.Cu] at (-0.25mm, 0mm) size=(0.5mm, 0.5mm) shape=rect mask-mode=none no-paste
+    pad 2 smd on [F.Cu] at (0.25mm, 0mm) size=(0.5mm, 0.5mm) shape=rect mask-mode=none no-paste
+    graphic rect on F.Fab at (0mm, 0mm) size=(1.0mm, 0.5mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, 0mm) size=(1.5mm, 1.0mm) width=0.05mm
+    field ref on F.Fab at (0mm, 0.85mm) anchor=bottom-center visible=false
+    field value on F.Fab at (0mm, -0.85mm) anchor=top-center visible=false
+}
+
+package "NetTie-3_SMD_0.5mm" bom=false pos=false {
+    description "3-pad 0.5mm bare-copper SMD net tie (3-domain star-ground bridge)"
+    category "Packages/NetTie"
+    tags ["net-tie", "smd", "bridge", "virtual"]
+    role net-tie
+    net-tie [1, 2, 3]
+    pad 1 smd on [F.Cu] at (-0.25mm, 0mm) size=(0.5mm, 0.5mm) shape=rect mask-mode=none no-paste
+    pad 2 smd on [F.Cu] at (0.25mm, 0mm) size=(0.5mm, 0.5mm) shape=rect mask-mode=none no-paste
+    pad 3 smd on [F.Cu] at (0mm, -0.5mm) size=(0.5mm, 0.5mm) shape=rect mask-mode=none no-paste
+    graphic rect on F.Fab at (0mm, -0.25mm) size=(1.0mm, 1.0mm) width=0.1mm
+    graphic rect on F.CrtYd at (0mm, -0.25mm) size=(1.5mm, 1.5mm) width=0.05mm
+    field ref on F.Fab at (0mm, 0.85mm) anchor=bottom-center visible=false
+    field value on F.Fab at (0mm, -1.25mm) anchor=top-center visible=false
+}
